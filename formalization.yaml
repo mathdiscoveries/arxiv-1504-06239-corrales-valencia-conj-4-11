@@ -18,12 +18,12 @@ sources:
   - title: "Proof of Conjecture 4.11 on Reduced Universal Gröbner Bases of Critical Ideals of Trees"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-1504-06239-corrales-valencia-conj-4-11"
+    id: "https://doi.org/10.5281/zenodo.25410481"
     type: paper
-    location: "https://mathdiscoveries.org/results/arxiv-1504-06239-corrales-valencia-conj-4-11"
+    location: "https://doi.org/10.5281/zenodo.25410481"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research finding. All 8 compared statements (5 main and 3 supporting, 8 of 8 claims, zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research finding. All 8 compared statements (5 main and 3 supporting, 8 of 8 claims, zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1504-06239-corrales-valencia-conj-4-11."
   - title: "Critical ideals of trees"
     authors:
       - "Hugo Corrales"
