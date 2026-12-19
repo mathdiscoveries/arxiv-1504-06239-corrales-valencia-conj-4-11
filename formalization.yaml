@@ -23,7 +23,7 @@ sources:
     location: "https://mathdiscoveries.org/results/arxiv-1504-06239-corrales-valencia-conj-4-11"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research finding. All 8 compared theorems (8 of 8 claims, zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research finding. All 8 compared statements (5 main and 3 supporting, 8 of 8 claims, zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
   - title: "Critical ideals of trees"
     authors:
       - "Hugo Corrales"
@@ -154,7 +154,7 @@ automation:
   notes: "Generated and checked by AI systems. Role split: the human author handled problem selection, workflow operation, and release curation without manually authoring or refereeing the proofs; AI systems handled Lean 4 formalization and automated statement-fidelity checking documented in CorralesValenciaConj411/fidelity.json, while the Lean 4.35.0 kernel (via lake build and CorralesValenciaConj411/Verify.lean) performed mechanical proof checking (with Palomar Comparator verification running after submission). Raw prompt and session transcripts are unrecorded in this archive. No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "None. All 8 of 8 compared theorems are proved unconditionally in pure-kernel Lean 4.35 with zero external Lean barriers."
+  divergences: "None. All 8 of 8 compared statements (5 main and 3 supporting) are proved unconditionally in pure-kernel Lean 4.35 with zero external Lean barriers."
 
 review:
   status: agent-reviewed
