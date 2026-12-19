@@ -6,7 +6,7 @@ Standalone pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`, zero umbrella impo
 
 Let `T` be a finite tree on `n ≥ 1` vertices `V` with generalized Laplacian `L(T, X) = diag(x_v) - A(T)` over `ℤ[x_v : v ∈ V]`, and for `1 ≤ j ≤ n` let `I_j(T, X) = ⟨j-minors of L(T, X)⟩ ⊆ ℤ[X]` be its `j`-critical ideal. Let `T^ℓ` be obtained by adding a single loop at each vertex (counted twice toward degree), let `F ⊆ V` be an inclusion-minimal feasible loop set of a size-`j` `2`-matching of `T^ℓ`, write `D_F = det L(T, X)[F, F]` (with `D_∅ = 1`), and set `B_j = { D_F | F inclusion-minimal feasible for size j }`.
 
-All 8 compared declarations (5 main statements, items 4 to 8, and 3 supporting statements, items 1 to 3) in `Challenge.lean` / `Solution.lean` / `comparator.json` are proved unconditionally across `CorralesValenciaConj411/{Minors,PathCover,Specialization,GroebnerBasis}.lean`:
+All 8 compared declarations (grouped editorially as 5 main statements, items 4 to 8, and 3 supporting statements, items 1 to 3) in `Challenge.lean` / `Solution.lean` / `comparator.json` are proved unconditionally across `CorralesValenciaConj411/{Minors,PathCover,Specialization,GroebnerBasis}.lean`:
 1. `twoMatching_minor_eq_pm_principalMinor`: existence of a `j × j` minor of `L(T, X)` equal to `+D_F` or `-D_F` for every size-`j` `2`-matching `(E, F)` of `T^ℓ` (proved via path orientation and tree edge-cut flows)
 2. `principalMinor_mem_criticalIdeal`: `D_F ∈ I_j(T, X)` for every feasible loop set `F`
 3. `principalMinor_leadingTerm_universal`: universal monic leading monomial `x_F` and monomial-divisor property (`c ≤ x_F` for all `c ∈ supp(D_F)`) of `D_F` for every finite subset `F` and every monomial order
@@ -16,7 +16,7 @@ All 8 compared declarations (5 main statements, items 4 to 8, and 3 supporting s
 7. `candidateBasis_isReducedUniversalGrobnerBasis`: `B_j` generates `I_j(T, X)` (Theorem 3.7, previewed as Theorem 3.6 in the introduction) and is a reduced universal Gröbner basis of `I_j(T, X)` over `ℤ[X]` for every monomial order `m`
 8. `corrales_valencia_conj_4_11`: Conjecture 4.11 of Corrales and Valencia (`arXiv:1504.06239v2`) in degree lexicographic order (`MonomialOrder.degLex`)
 
-The signed statement-fidelity record `CorralesValenciaConj411/fidelity.json` was written before this grouping and marks item 3 as a main statement. The grouping does not affect any kernel or comparison check.
+The checksum-linked statement-fidelity record `CorralesValenciaConj411/fidelity.json` was written before this editorial grouping and marks item 3 as a main statement (6 main and 2 supporting). The grouping does not affect any kernel or comparison check.
 
 ## Package Layout
 
@@ -40,7 +40,7 @@ lake build CorralesValenciaConj411 CorralesValenciaConj411.Verify CorralesValenc
 
 ## Prior Work and References
 
-- H. Corrales and C. E. Valencia, *Critical ideals of trees*, `arXiv:1504.06239v2` (submitted 2015-04-23, revised 2017-06-12, `Zbl arXiv:1504.06239`; source TeX and PDF read in full text; Definition 2.8, Theorem 3.7 [previewed as Theorem 3.6 in the introduction], Theorem 4.8, and Conjecture 4.11 formalized here).
+- H. Corrales and C. E. Valencia, *Critical ideals of trees*, `arXiv:1504.06239v2` (submitted 2015-04-23, revised 2017-06-12, `Zbl arXiv:1504.06239`; source TeX and PDF read in full text; Definition 2.8, Theorem 3.7 [previewed as Theorem 3.6 in the introduction], and Conjecture 4.11 formalized here; Theorem 4.8 is the `j = n - 1` special case of Conjecture 4.11).
 - H. Corrales and C. E. Valencia, *On the critical ideals of graphs*, *Linear Algebra and its Applications* **439**(12):3870–3892 (2013), `doi:10.1016/j.laa.2013.10.011`, `arxiv:1205.3105` (open-access preprint `arXiv:1205.3105v3` read in full text).
 - W. W. Adams and P. Loustaunau, *An Introduction to Gröbner Bases*, Graduate Studies in Mathematics, Vol. 3, American Mathematical Society, Providence, RI (1994), `doi:10.1090/gsm/003`, `Zbl 0803.13015` (metadata verified).
 - C. A. Alfaro and J. C.-H. Lin, *Critical ideals, minimum rank and zero forcing number*, *Appl. Math. Comput.* **358**:305–313 (2019), `doi:10.1016/j.amc.2019.04.043`, `arXiv:1710.03386v1` (read in full text; recalls M(T) = P(T) = Δ(T) for trees, relates them to algebraic co-rank (Theorem 12, p. 8) and proves ν₂(T) = n − P(T) directly (Proposition 13, p. 8), the full-vertex case of the path-cover statements here; no Gröbner basis for a general tree).
