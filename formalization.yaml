@@ -1,0 +1,183 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Proof of Conjecture 4.11 on Reduced Universal Gröbner Bases of Critical Ideals of Trees"
+  description: "Pure-kernel Lean 4.35 + Mathlib formalization proving Conjecture 4.11 of Hugo Corrales and Carlos E. Valencia (arXiv:1504.06239v2) for all critical ideals of finite trees over Z[X], simultaneously for every monomial order, with all 8 of 8 compared statements proved unconditionally (zero sorry in the proved solution and library, zero native_decide, standard axioms only). For a finite tree T on n >= 1 vertices with generalized Laplacian L(T, X) = diag(x_v) - A(T) and 1 <= j <= n, let I_j(T, X) be the ideal of j x j minors of L(T, X) in Z[X], and let B_j consist of the principal minors det L[F, F] over inclusion-minimal loop sets F of size-j 2-matchings of the looped tree T^l. Combining tree edge-cut flows, a rooted-tree path-covering min-max theorem, low-rank diagonal specializations as t -> infinity, and monic multivariate division over Z[X], we prove B_j is a reduced universal Gröbner basis of I_j(T, X) for every monomial order, including degree lexicographic order. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1504-06239-corrales-valencia-conj-4-11"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "math.AC"]
+  msc2020: ["05C05", "13P10", "05C50"]
+
+sources:
+  - title: "Proof of Conjecture 4.11 on Reduced Universal Gröbner Bases of Critical Ideals of Trees"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-1504-06239-corrales-valencia-conj-4-11"
+    type: paper
+    location: "https://mathdiscoveries.org/results/arxiv-1504-06239-corrales-valencia-conj-4-11"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion research finding. All 8 compared theorems (8 of 8 claims, zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Critical ideals of trees"
+    authors:
+      - "Hugo Corrales"
+      - "Carlos E. Valencia"
+    id: "arxiv:1504.06239"
+    type: paper
+    location: "https://arxiv.org/abs/1504.06239"
+    relationship: background
+    note: "Open-access preprint arXiv:1504.06239v2 (revised 2017-06-12, Zbl arXiv:1504.06239), read in full text (TeX and PDF); defines generalized Laplacian L(T, X), j-critical ideal I_j(T, X) over Z[X], minimal 2-matchings (Definition 2.8), Theorem 3.7 (previewed as Theorem 3.6 in the introduction), and Conjecture 4.11 proved here."
+  - title: "On the critical ideals of graphs"
+    authors:
+      - "Hugo Corrales"
+      - "Carlos E. Valencia"
+    id: "doi:10.1016/j.laa.2013.10.011"
+    type: paper
+    location: "https://doi.org/10.1016/j.laa.2013.10.011"
+    relationship: background
+    note: "Linear Algebra and its Applications 439(12):3870-3892 (2013), arxiv:1205.3105 (open-access arXiv:1205.3105v3 read in full text); introduces critical ideals of graphs and computes reduced Gröbner bases for complete graphs, paths, and cycles."
+  - title: "An Introduction to Gröbner Bases"
+    authors:
+      - "William W. Adams"
+      - "Philippe Loustaunau"
+    id: "doi:10.1090/gsm/003"
+    type: book
+    location: "https://doi.org/10.1090/gsm/003"
+    relationship: background
+    note: "Graduate Studies in Mathematics, Vol. 3, American Mathematical Society (1994), Zbl 0803.13015; standard textbook reference for Gröbner bases over principal ideal domains."
+  - title: "Critical ideals, minimum rank and zero forcing number"
+    authors:
+      - "Carlos A. Alfaro"
+      - "Jephian C.-H. Lin"
+    id: "arxiv:1710.03386"
+    type: paper
+    location: "https://arxiv.org/abs/1710.03386"
+    relationship: background
+    note: "Appl. Math. Comput. 358:305-313 (2019), doi:10.1016/j.amc.2019.04.043, arXiv:1710.03386v1 read in full text; recalls M(T) = P(T) = Δ(T) for trees, relates them to algebraic co-rank (Theorem 12, p. 8) and proves ν₂(T) = n − P(T) directly (Proposition 13, p. 8), the full-vertex case of the path-cover statements here; no Gröbner basis for a general tree."
+  - title: "The structure of sandpile groups of outerplanar graphs"
+    authors:
+      - "Carlos A. Alfaro"
+      - "Ralihe R. Villagrán"
+    id: "arxiv:2005.01314"
+    type: paper
+    location: "https://arxiv.org/abs/2005.01314"
+    relationship: background
+    note: "Preprint arXiv:2005.01314 (2020) read in full text; restates the Corrales-Valencia generator theorem (Lemma 11, p. 8), applies it to sandpile groups of outerplane graphs whose weak dual is a tree (Theorem 12, p. 8), recalls γ(T) = ν₂(T) and the vertex-deletion formula (Remark 14, p. 10), and uses the co-rank characterization of paths (Section 3.1, p. 10); no Gröbner basis for a general tree."
+  - title: "On the Critical Ideals of Complete Multipartite Graphs"
+    authors:
+      - "Yibo Gao"
+    id: "doi:10.13001/ela.2020.5123"
+    type: paper
+    location: "https://doi.org/10.13001/ela.2020.5123"
+    relationship: background
+    note: "The Electronic Journal of Linear Algebra 36:94-105 (2020), open-access PDF read in full text; studies critical ideals of complete multipartite graphs."
+  - title: "Critical ideals and applications"
+    authors:
+      - "Carlos A. Alfaro"
+    id: "doi:10.21711/231766362020/rmc467"
+    type: paper
+    location: "https://doi.org/10.21711/231766362020/rmc467"
+    relationship: background
+    note: "Matemática Contemporânea 46(7) (2020), open-access PDF read in full text; survey on critical ideals, minimum rank, and sandpile groups."
+  - title: "A note on the critical ideals of a cycle"
+    authors:
+      - "XiaoLin Li"
+      - "Haiyan Chen"
+    id: "doi:10.1016/j.disc.2022.113107"
+    type: paper
+    location: "https://doi.org/10.1016/j.disc.2022.113107"
+    relationship: background
+    note: "Discrete Mathematics 345(12):113107 (2022), Zbl 1497.13040; metadata and zbMATH abstract verified (paywalled journal PDF not accessed); treats cycles and thick wheels."
+  - title: "Algorithmic proof of MaxMult(T) = p(T)"
+    authors:
+      - "In-Jae Kim"
+    id: "doi:10.4134/CKMS.2012.27.4.665"
+    type: paper
+    location: "https://doi.org/10.4134/CKMS.2012.27.4.665"
+    relationship: background
+    note: "Communications of the Korean Mathematical Society 27(4):665-668 (2012); Crossref metadata verified (full text not accessed); concerns the full-vertex path cover number, while the min-max identity here allows an arbitrary prescribed vertex subset."
+  - title: "The maximum multiplicity of an eigenvalue in a matrix whose graph is a tree"
+    authors:
+      - "Charles R. Johnson"
+      - "António Leal Duarte"
+    id: "doi:10.1080/03081089908818608"
+    type: paper
+    location: "https://doi.org/10.1080/03081089908818608"
+    relationship: background
+    note: "Linear and Multilinear Algebra 46(1-2):139-144 (1999); Crossref metadata verified (full text not accessed); source of M(T) = P(T) = Δ(T) for trees as recalled in arXiv:1710.03386v1, Section 4."
+  - title: "The Steiner cycle and path cover problem on interval graphs"
+    authors:
+      - "Ante Ćustić"
+      - "Stefan Lendl"
+    id: "arxiv:1802.08577"
+    type: paper
+    location: "https://arxiv.org/abs/1802.08577"
+    relationship: background
+    note: "J. Comb. Optim. 43(1):226-234 (2022), doi:10.1007/s10878-021-00757-7; preprint arXiv:1802.08577v1 read in full text; Proposition 1 (p. 3) is the separator lower bound for Steiner path covers in general graphs and Theorem 5 (p. 5) proves optimality on interval graphs, not trees."
+  - title: "Determinantal Ideals of Graphs"
+    authors:
+      - "Carlos A. Alfaro"
+      - "Juan Pablo Serrano"
+      - "Ralihe R. Villagrán"
+    id: "doi:10.1007/978-3-030-93954-0_75-1"
+    type: book
+    location: "https://doi.org/10.1007/978-3-030-93954-0_75-1"
+    relationship: background
+    note: "In Handbook of Visual, Experimental and Computational Mathematics, pp. 1-32, Springer Nature Switzerland (2025); Crossref and OpenAlex metadata verified (paywalled chapter not accessed in full text)."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4.35 + Mathlib formalization proving Conjecture 4.11 of Hugo Corrales and Carlos E. Valencia (arXiv:1504.06239v2) for every j-critical ideal I_j(T, X) of a finite tree T over Z[X], simultaneously for every monomial order, proving all 8 of 8 compared statements (5 main and 3 supporting) in comparator.json (zero external Lean barriers; CorralesValenciaConj411/Verify.lean checks axioms on all 8 compared theorems in CorralesValenciaConj411; CorralesValenciaConj411/Sanity.lean provides 8 hypothesis-satisfiability witnesses and 32 affirmative and negative tests covering all 16 specification definitions; Solution.lean and the proved library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 8 intentional Palomar Comparator sorry placeholders)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build and CorralesValenciaConj411/Verify.lean axiom checks on Solution.lean and the proved library, while Challenge.lean holds Palomar Comparator sorry placeholders; mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission); raw prompt and session transcripts are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM"
+      prompting_notes: "Statement-first pure-kernel Lean 4.35 + Mathlib formalization; raw prompt transcripts and session logs are not archived in this repository."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author handled problem selection, workflow operation, and release curation without manually authoring or refereeing the proofs; AI systems handled Lean 4 formalization and automated statement-fidelity checking documented in CorralesValenciaConj411/fidelity.json, while the Lean 4.35.0 kernel (via lake build and CorralesValenciaConj411/Verify.lean) performed mechanical proof checking (with Palomar Comparator verification running after submission). Raw prompt and session transcripts are unrecorded in this archive. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None. All 8 of 8 compared theorems are proved unconditionally in pure-kernel Lean 4.35 with zero external Lean barriers."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "An automated statement-fidelity assessment examines all 8 compared formal theorem statements (5 main and 3 supporting), all 16 project-local specification definitions in Challenge.lean, and the Sanity.lean tests (8 hypothesis-satisfiability witnesses plus 32 affirmative and negative tests covering every definition), mapping and comparing the formal statements against the companion informal mathematical statements in CorralesValenciaConj411/fidelity.json. Mechanically, the Lean 4.35.0 kernel (lake build and CorralesValenciaConj411/Verify.lean covering all 8 compared theorems) verifies zero sorry in Solution.lean and the proved library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "CorralesValenciaConj411"
+  theorems:
+    - name: "twoMatching_minor_eq_pm_principalMinor"
+      informal: "For every finite tree T and every size-j 2-matching (E, F) of T^l, there exists a j x j minor of L(T, X) equal to +D_F or -D_F (proved via path orientation and tree edge-cut flows)."
+    - name: "principalMinor_mem_criticalIdeal"
+      informal: "For every finite tree T and every feasible loop set F of size j, the principal minor D_F = det L(T, X)[F, F] belongs to I_j(T, X)."
+    - name: "principalMinor_leadingTerm_universal"
+      informal: "For every simple graph T, finite subset F, and monomial order m, D_F has leading monomial x_F, leading coefficient 1, and every monomial in its support divides x_F."
+    - name: "feasibleLoopSet_iff_pathCover"
+      informal: "For a finite tree T, integer 0 <= j <= |V|, and B <= V, B contains a feasible loop set of size j if and only if V \\ B can be covered by r vertex-disjoint simple paths with r + j <= |V|."
+    - name: "pathCover_minmax"
+      informal: "For every finite tree T and subset R <= V, c_R(T - S) <= |P| + |S| for every path cover P of R and separator S <= V, with equality attained by some pair (P, S)."
+    - name: "topDegree_mem_contains_feasible"
+      informal: "For every finite tree T, 1 <= j <= |V|, f in I_j(T, X), and maximum-degree monomial alpha in supp(f), some inclusion-minimal feasible loop set F satisfies x_F | x^alpha."
+    - name: "candidateBasis_isReducedUniversalGrobnerBasis"
+      informal: "For every finite tree T, 1 <= j <= |V|, and every monomial order m, B_j generates I_j(T, X) over Z[X] and is a reduced Gröbner basis of I_j(T, X) with respect to m."
+    - name: "corrales_valencia_conj_4_11"
+      informal: "Conjecture 4.11 of Corrales and Valencia (arXiv:1504.06239v2) holds: B_j is a reduced Gröbner basis of I_j(T, X) over Z[X] in degree lexicographic order."

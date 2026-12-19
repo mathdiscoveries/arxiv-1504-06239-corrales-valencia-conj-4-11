@@ -1,0 +1,149 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.IsComponentMeeting",
+      "type": "{V : Type} → SimpleGraph V → Finset V → Finset V → Finset V → Prop",
+      "value": "fun {V : Type} (T : SimpleGraph V) (S R C : Finset V) =>\n  (∃ v ∈ C, v ∈ R) ∧\n    (∀ v ∈ C, v ∉ S) ∧\n      (∀ u ∈ C, ∀ v ∈ C, ∃ (w : T.Walk u v), ∀ x ∈ w.support, x ∉ S) ∧ ∀ u ∈ C, ∀ v ∉ S, T.Adj u v → v ∈ C"
+    },
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.IsComponentsMeetingSet",
+      "type": "{V : Type} → SimpleGraph V → Finset V → Finset V → Finset (Finset V) → Prop",
+      "value": "fun {V : Type} (T : SimpleGraph V) (S R : Finset V) (K : Finset (Finset V)) =>\n  ∀ (C : Finset V), C ∈ K ↔ CorralesValenciaConj411.IsComponentMeeting T S R C"
+    },
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.IsFeasibleLoopSet",
+      "type": "{V : Type} → [DecidableEq V] → SimpleGraph V → ℕ → Finset V → Prop",
+      "value": "fun {V : Type} [DecidableEq V] (T : SimpleGraph V) (j : ℕ) (F : Finset V) =>\n  ∃ (E : Finset (Sym2 V)), CorralesValenciaConj411.IsTwoMatching T j E F"
+    },
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.IsGrobnerBasis",
+      "type": "{V : Type} → MonomialOrder V → Ideal (MvPolynomial V ℤ) → Set (MvPolynomial V ℤ) → Prop",
+      "value": "fun {V : Type} (m : MonomialOrder V) (I : Ideal (MvPolynomial V ℤ)) (B : Set (MvPolynomial V ℤ)) =>\n  B.Finite ∧\n    (∀ b ∈ B, b ≠ 0) ∧\n      B ⊆ ↑I ∧ CorralesValenciaConj411.leadingTermIdeal m B = CorralesValenciaConj411.leadingTermIdeal m ↑I",
+      "value_typed": "fun {V : Type} (m : MonomialOrder V) (I : Ideal (MvPolynomial V ℤ)) (B : Set (MvPolynomial V ℤ)) =>\n  B.Finite ∧\n    (∀ b ∈ B, b ≠ 0) ∧\n      B ⊆ (↑I : Set (MvPolynomial V ℤ)) ∧\n        CorralesValenciaConj411.leadingTermIdeal m B =\n          CorralesValenciaConj411.leadingTermIdeal m (↑I : Set (MvPolynomial V ℤ))"
+    },
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.IsMinimalFeasibleLoopSet",
+      "type": "{V : Type} → [DecidableEq V] → SimpleGraph V → ℕ → Finset V → Prop",
+      "value": "fun {V : Type} [DecidableEq V] (T : SimpleGraph V) (j : ℕ) (F : Finset V) =>\n  CorralesValenciaConj411.IsFeasibleLoopSet T j F ∧\n    ∀ (F' : Finset V), CorralesValenciaConj411.IsFeasibleLoopSet T j F' → ¬F' ⊂ F"
+    },
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.IsPathCover",
+      "type": "{V : Type} → SimpleGraph V → Finset V → Finset (List V) → Prop",
+      "value": "fun {V : Type} (T : SimpleGraph V) (R : Finset V) (P : Finset (List V)) =>\n  (∀ p ∈ P, CorralesValenciaConj411.IsSimplePath T p) ∧\n    (∀ p ∈ P, ∀ q ∈ P, p ≠ q → ∀ v ∈ p, v ∉ q) ∧ ∀ v ∈ R, ∃ p ∈ P, v ∈ p"
+    },
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.IsReducedGrobnerBasis",
+      "type": "{V : Type} → MonomialOrder V → Ideal (MvPolynomial V ℤ) → Set (MvPolynomial V ℤ) → Prop",
+      "value": "fun {V : Type} (m : MonomialOrder V) (I : Ideal (MvPolynomial V ℤ)) (B : Set (MvPolynomial V ℤ)) =>\n  CorralesValenciaConj411.IsGrobnerBasis m I B ∧\n    (∀ b ∈ B, m.leadingCoeff b = 1) ∧ ∀ b₁ ∈ B, ∀ b₂ ∈ B, b₁ ≠ b₂ → ∀ c ∈ b₁.support, ¬m.degree b₂ ≤ c"
+    },
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.IsSimplePath",
+      "type": "{V : Type} → SimpleGraph V → List V → Prop",
+      "value": "fun {V : Type} (T : SimpleGraph V) (p : List V) => p ≠ [] ∧ p.Nodup ∧ List.IsChain T.Adj p"
+    },
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.IsTwoMatching",
+      "type": "{V : Type} → [DecidableEq V] → SimpleGraph V → ℕ → Finset (Sym2 V) → Finset V → Prop",
+      "value": "fun {V : Type} [DecidableEq V] (T : SimpleGraph V) (j : ℕ) (E : Finset (Sym2 V)) (F : Finset V) =>\n  (∀ e ∈ E, e ∈ T.edgeSet) ∧ E.card + F.card = j ∧ ∀ (v : V), ({e ∈ E | v ∈ e}.card + if v ∈ F then 2 else 0) ≤ 2"
+    },
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.candidateBasis",
+      "type": "{V : Type} → [DecidableEq V] → (T : SimpleGraph V) → [DecidableRel T.Adj] → ℕ → Set (MvPolynomial V ℤ)",
+      "value": "fun {V : Type} [DecidableEq V] (T : SimpleGraph V) [DecidableRel T.Adj] (j : ℕ) =>\n  {p : MvPolynomial V ℤ |\n    ∃ (F : Finset V),\n      CorralesValenciaConj411.IsMinimalFeasibleLoopSet T j F ∧ p = CorralesValenciaConj411.principalMinor T F}"
+    },
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.criticalIdeal",
+      "type": "{V : Type} → [DecidableEq V] → (T : SimpleGraph V) → [DecidableRel T.Adj] → ℕ → Ideal (MvPolynomial V ℤ)",
+      "value": "fun {V : Type} [DecidableEq V] (T : SimpleGraph V) [DecidableRel T.Adj] (j : ℕ) =>\n  Ideal.span (CorralesValenciaConj411.matrixMinors (CorralesValenciaConj411.genLaplacian T) j)"
+    },
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.genLaplacian",
+      "type": "{V : Type} → [DecidableEq V] → (T : SimpleGraph V) → [DecidableRel T.Adj] → Matrix V V (MvPolynomial V ℤ)",
+      "value": "fun {V : Type} [DecidableEq V] (T : SimpleGraph V) [DecidableRel T.Adj] (u v : V) =>\n  if u = v then MvPolynomial.X u else if T.Adj u v then -1 else 0"
+    },
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.indicatorMonomial",
+      "type": "{V : Type} → Finset V → V →₀ ℕ",
+      "value": "fun {V : Type} (F : Finset V) => ∑ v ∈ F, Finsupp.single v 1"
+    },
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.leadingTermIdeal",
+      "type": "{V : Type} → MonomialOrder V → Set (MvPolynomial V ℤ) → Ideal (MvPolynomial V ℤ)",
+      "value": "fun {V : Type} (m : MonomialOrder V) (S : Set (MvPolynomial V ℤ)) => Ideal.span (m.leadingTerm '' S)"
+    },
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.matrixMinors",
+      "type": "{V : Type} → Matrix V V (MvPolynomial V ℤ) → ℕ → Set (MvPolynomial V ℤ)",
+      "value": "fun {V : Type} (M : Matrix V V (MvPolynomial V ℤ)) (j : ℕ) =>\n  {p : MvPolynomial V ℤ | ∃ (r : Fin j ↪ V) (c : Fin j ↪ V), p = (M.submatrix ⇑r ⇑c).det}",
+      "value_typed": "fun {V : Type} (M : Matrix V V (MvPolynomial V ℤ)) (j : ℕ) =>\n  {p : MvPolynomial V ℤ | ∃ (r : Fin j ↪ V) (c : Fin j ↪ V), p = (M.submatrix (⇑r : Fin j → V) (⇑c : Fin j → V)).det}"
+    },
+    {
+      "kind": "def",
+      "name": "CorralesValenciaConj411.principalMinor",
+      "type": "{V : Type} → [DecidableEq V] → (T : SimpleGraph V) → [DecidableRel T.Adj] → Finset V → MvPolynomial V ℤ",
+      "value": "fun {V : Type} [DecidableEq V] (T : SimpleGraph V) [DecidableRel T.Adj] (F : Finset V) =>\n  ((CorralesValenciaConj411.genLaplacian T).submatrix Subtype.val Subtype.val).det"
+    }
+  ],
+  "footguns": [],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "CorralesValenciaConj411.candidateBasis_isReducedUniversalGrobnerBasis",
+      "statement": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] (T : SimpleGraph V) [inst_2 : DecidableRel T.Adj], T.IsTree → ∀ (j : ℕ), 1 ≤ j → j ≤ Fintype.card V → ∀ (m : MonomialOrder V), Ideal.span (CorralesValenciaConj411.candidateBasis T j) = CorralesValenciaConj411.criticalIdeal T j ∧ CorralesValenciaConj411.IsReducedGrobnerBasis m (CorralesValenciaConj411.criticalIdeal T j) (CorralesValenciaConj411.candidateBasis T j)",
+      "statement_sha256": "0f1d482a5ea3d87df163719385b21f63f09da4ddbdb66d6b2de8a38f834473f1"
+    },
+    {
+      "name": "CorralesValenciaConj411.corrales_valencia_conj_4_11",
+      "statement": "∀ {V : Type} [inst : Fintype V] [inst_1 : LinearOrder V] (T : SimpleGraph V) [inst_2 : DecidableRel T.Adj], T.IsTree → ∀ (j : ℕ), 1 ≤ j → j ≤ Fintype.card V → CorralesValenciaConj411.IsReducedGrobnerBasis MonomialOrder.degLex (CorralesValenciaConj411.criticalIdeal T j) (CorralesValenciaConj411.candidateBasis T j)",
+      "statement_sha256": "97f1658c8f289cfe6eb3d98f628dd5e40ec6af4432ec049380cc7afa774208dc"
+    },
+    {
+      "name": "CorralesValenciaConj411.feasibleLoopSet_iff_pathCover",
+      "statement": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] (T : SimpleGraph V), T.IsTree → ∀ j ≤ Fintype.card V, ∀ (B : Finset V), (∃ F ⊆ B, CorralesValenciaConj411.IsFeasibleLoopSet T j F) ↔ ∃ (P : Finset (List V)), CorralesValenciaConj411.IsPathCover T (Finset.univ \\ B) P ∧ P.card + j ≤ Fintype.card V",
+      "statement_sha256": "afd4af8c41bdce2b79e015f1a99019249e590971f48aba6fd321e5a538febb7d"
+    },
+    {
+      "name": "CorralesValenciaConj411.pathCover_minmax",
+      "statement": "∀ {V : Type} [Fintype V] [DecidableEq V] (T : SimpleGraph V), T.IsTree → ∀ (R : Finset V), (∀ (P : Finset (List V)) (S : Finset V) (K : Finset (Finset V)), CorralesValenciaConj411.IsPathCover T R P → CorralesValenciaConj411.IsComponentsMeetingSet T S R K → K.card ≤ P.card + S.card) ∧ ∃ (P : Finset (List V)) (S : Finset V) (K : Finset (Finset V)), CorralesValenciaConj411.IsPathCover T R P ∧ CorralesValenciaConj411.IsComponentsMeetingSet T S R K ∧ K.card = P.card + S.card",
+      "statement_sha256": "75c31ec02a66535a4e9240bb134dff045d3e3d5f6ab535293a4224bc84b2fbb1"
+    },
+    {
+      "name": "CorralesValenciaConj411.principalMinor_leadingTerm_universal",
+      "statement": "∀ {V : Type} [inst : DecidableEq V] (T : SimpleGraph V) [inst_1 : DecidableRel T.Adj] (F : Finset V) (m : MonomialOrder V), m.degree (CorralesValenciaConj411.principalMinor T F) = CorralesValenciaConj411.indicatorMonomial F ∧ m.leadingCoeff (CorralesValenciaConj411.principalMinor T F) = 1 ∧ ∀ c ∈ (CorralesValenciaConj411.principalMinor T F).support, c ≤ CorralesValenciaConj411.indicatorMonomial F",
+      "statement_sha256": "b9d24a9c2702091a5c9edb4734e92c5f25f705c13995de735ecad0ffe2f3d530"
+    },
+    {
+      "name": "CorralesValenciaConj411.principalMinor_mem_criticalIdeal",
+      "statement": "∀ {V : Type} [Fintype V] [inst : DecidableEq V] (T : SimpleGraph V) [inst_1 : DecidableRel T.Adj], T.IsTree → ∀ (j : ℕ) (F : Finset V), CorralesValenciaConj411.IsFeasibleLoopSet T j F → CorralesValenciaConj411.principalMinor T F ∈ CorralesValenciaConj411.criticalIdeal T j",
+      "statement_sha256": "fc450e4d039b3b24b229573217865506f14fb084104fcad331baac7a5e84d51b"
+    },
+    {
+      "name": "CorralesValenciaConj411.topDegree_mem_contains_feasible",
+      "statement": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] (T : SimpleGraph V) [inst_2 : DecidableRel T.Adj], T.IsTree → ∀ (j : ℕ), 1 ≤ j → j ≤ Fintype.card V → ∀ f ∈ CorralesValenciaConj411.criticalIdeal T j, ∀ α ∈ f.support, (∀ β ∈ f.support, (β.sum fun (x : V) (e : ℕ) => e) ≤ α.sum fun (x : V) (e : ℕ) => e) → ∃ (F : Finset V), CorralesValenciaConj411.IsMinimalFeasibleLoopSet T j F ∧ CorralesValenciaConj411.indicatorMonomial F ≤ α",
+      "statement_sha256": "b03aac2c03bda73fea2b3f18171d640589e8abe3229e4ba855ee84afd382b523"
+    },
+    {
+      "name": "CorralesValenciaConj411.twoMatching_minor_eq_pm_principalMinor",
+      "statement": "∀ {V : Type} [Fintype V] [inst : DecidableEq V] (T : SimpleGraph V) [inst_1 : DecidableRel T.Adj], T.IsTree → ∀ (j : ℕ) (E : Finset (Sym2 V)) (F : Finset V), CorralesValenciaConj411.IsTwoMatching T j E F → ∃ (r : Fin j ↪ V) (c : Fin j ↪ V), ((CorralesValenciaConj411.genLaplacian T).submatrix ⇑r ⇑c).det = CorralesValenciaConj411.principalMinor T F ∨ ((CorralesValenciaConj411.genLaplacian T).submatrix ⇑r ⇑c).det = -CorralesValenciaConj411.principalMinor T F",
+      "statement_sha256": "8e5a1082b37fe204385f5252dc3af4aabf405872773f40032333ae5e4d363c1c",
+      "statement_typed": "∀ {V : Type} [Fintype V] [inst : DecidableEq V] (T : SimpleGraph V) [inst_1 : DecidableRel T.Adj], T.IsTree → ∀ (j : ℕ) (E : Finset (Sym2 V)) (F : Finset V), CorralesValenciaConj411.IsTwoMatching T j E F → ∃ (r : Fin j ↪ V) (c : Fin j ↪ V), ((CorralesValenciaConj411.genLaplacian T).submatrix (⇑r : Fin j → V) (⇑c : Fin j → V)).det = CorralesValenciaConj411.principalMinor T F ∨ ((CorralesValenciaConj411.genLaplacian T).submatrix (⇑r : Fin j → V) (⇑c : Fin j → V)).det = -CorralesValenciaConj411.principalMinor T F"
+    }
+  ]
+}

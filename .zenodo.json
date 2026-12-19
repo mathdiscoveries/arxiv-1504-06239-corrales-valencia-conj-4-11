@@ -1,0 +1,87 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "title": "Proof of Conjecture 4.11 on Reduced Universal Gröbner Bases of Critical Ideals of Trees",
+  "description": "Standalone Lean 4.35 + Mathlib formalization proving Conjecture 4.11 of Hugo Corrales and Carlos E. Valencia (arXiv:1504.06239v2) and the stronger universal Gröbner basis theorem for all critical ideals of finite trees over Z[X]. All 8 of 8 compared theorems are proved unconditionally (zero sorry in Solution.lean and the proved library while Challenge.lean intentionally holds 8 Palomar Comparator sorry placeholders, zero native_decide, zero external Lean barriers, standard axioms only): the deduplicated inclusion-minimal 2-matching principal minors B_j = { det L(T, X)[F, F] } form a reduced universal Gröbner basis of the j-critical ideal I_j(T, X) in Z[X] for every finite tree T, every 1 <= j <= |V|, and every monomial order, including degree lexicographic order. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1504-06239-corrales-valencia-conj-4-11",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "graph theory",
+    "critical ideals",
+    "generalized Laplacian",
+    "universal Grobner basis",
+    "trees",
+    "determinantal ideals"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-1504-06239-corrales-valencia-conj-4-11",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1504.06239",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1710.03386",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2005.01314",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.21711/231766362020/rmc467",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.laa.2013.10.011",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/gsm/003",
+      "relation": "references",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "https://doi.org/10.13001/ela.2020.5123",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.disc.2022.113107",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.4134/CKMS.2012.27.4.665",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1080/03081089908818608",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-3-030-93954-0_75-1",
+      "relation": "references",
+      "resource_type": "publication-book"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+}

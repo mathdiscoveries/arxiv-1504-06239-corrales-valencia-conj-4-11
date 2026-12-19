@@ -1,0 +1,14 @@
+'CorralesValenciaConj411.twoMatching_minor_eq_pm_principalMinor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CorralesValenciaConj411.principalMinor_mem_criticalIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorralesValenciaConj411.principalMinor_leadingTerm_universal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CorralesValenciaConj411.feasibleLoopSet_iff_pathCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorralesValenciaConj411.pathCover_minmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorralesValenciaConj411.topDegree_mem_contains_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorralesValenciaConj411.candidateBasis_isReducedUniversalGrobnerBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CorralesValenciaConj411.corrales_valencia_conj_4_11' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CorralesValenciaConj411.twoMatching_minor_eq_pm_principalMinor",
+    "CorralesValenciaConj411.principalMinor_mem_criticalIdeal",
+    "CorralesValenciaConj411.principalMinor_leadingTerm_universal",
+    "CorralesValenciaConj411.feasibleLoopSet_iff_pathCover",
+    "CorralesValenciaConj411.pathCover_minmax",
+    "CorralesValenciaConj411.topDegree_mem_contains_feasible",
+    "CorralesValenciaConj411.candidateBasis_isReducedUniversalGrobnerBasis",
+    "CorralesValenciaConj411.corrales_valencia_conj_4_11"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "schema_version": 2,
+  "target": "CorralesValenciaConj411",
+  "spec_module": "Challenge",
+  "sources_sha256": "750276008dd13fda176b880f718f794b71a7b9993ff1e498ffc348455b81cc3c",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "pure-math",
+  "open_problems": [],
+  "external_hypotheses": [],
+  "scope": {
+    "axiom_reports": 8,
+    "specification_definitions": 16,
+    "compared_theorems": 8,
+    "supporting": 0,
+    "note": "axiom_reports counts standalone #print axioms queries in Verify.lean, covering all 8 compared theorems."
+  },
+  "claims": [
+    {
+      "claim_id": "C1",
+      "informal_statement": "For every finite tree `T` and every size-`j` `2`-matching `(E, F)` of `T^ℓ`, there exists a `j × j` submatrix of `L(T, X)` whose determinant equals `+D_F` or `-D_F` (proved by orienting the non-loop paths and using a tree edge-cut flow argument).",
+      "lean_theorem": "CorralesValenciaConj411.twoMatching_minor_eq_pm_principalMinor",
+      "lean_statement_sha256": "8e5a1082b37fe204385f5252dc3af4aabf405872773f40032333ae5e4d363c1c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CorralesValenciaConj411.Sanity.twoMatching_minor_eq_pm_principalMinor_nonvacuous"
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "For every finite tree `T`, integer `j`, and feasible loop set `F` of size `j`, the principal minor `D_F = det L(T, X)[F, F]` belongs to `I_j(T, X)`.",
+      "lean_theorem": "CorralesValenciaConj411.principalMinor_mem_criticalIdeal",
+      "lean_statement_sha256": "fc450e4d039b3b24b229573217865506f14fb084104fcad331baac7a5e84d51b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CorralesValenciaConj411.Sanity.principalMinor_mem_criticalIdeal_nonvacuous"
+    },
+    {
+      "claim_id": "C3",
+      "informal_statement": "For every simple graph `T`, every finite subset `F ⊆ V`, and every monomial order `m`, `D_F` has leading monomial `x_F`, leading coefficient `1`, and every monomial in the support of `D_F` divides `x_F`.",
+      "lean_theorem": "CorralesValenciaConj411.principalMinor_leadingTerm_universal",
+      "lean_statement_sha256": "b9d24a9c2702091a5c9edb4734e92c5f25f705c13995de735ecad0ffe2f3d530",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CorralesValenciaConj411.Sanity.principalMinor_leadingTerm_universal_nonvacuous"
+    },
+    {
+      "claim_id": "C4",
+      "informal_statement": "For every finite tree `T`, `j ≤ |V|`, and `B ⊆ V`, `B` contains a feasible loop set of size `j` if and only if `V \\ B` can be covered by `r` pairwise vertex-disjoint simple paths of `T` (singletons allowed, paths may use vertices outside `V \\ B`) with `r + j ≤ |V|`.",
+      "lean_theorem": "CorralesValenciaConj411.feasibleLoopSet_iff_pathCover",
+      "lean_statement_sha256": "afd4af8c41bdce2b79e015f1a99019249e590971f48aba6fd321e5a538febb7d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CorralesValenciaConj411.Sanity.feasibleLoopSet_iff_pathCover_nonvacuous"
+    },
+    {
+      "claim_id": "C5",
+      "informal_statement": "For every finite tree `T` and every `R ⊆ V`, every vertex-disjoint path cover `P` of `R` and every separator `S ⊆ V` satisfy `c_R(T - S) ≤ |P| + |S|`, and equality `c_R(T - S) = |P| + |S|` is achieved by some pair `(P, S)` (establishing Eq. (1), `p(R) = max_{S ⊆ V} [c_R(T - S) - |S|]`).",
+      "lean_theorem": "CorralesValenciaConj411.pathCover_minmax",
+      "lean_statement_sha256": "75c31ec02a66535a4e9240bb134dff045d3e3d5f6ab535293a4224bc84b2fbb1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CorralesValenciaConj411.Sanity.pathCover_minmax_nonvacuous"
+    },
+    {
+      "claim_id": "C6",
+      "informal_statement": "For every finite tree `T`, `1 ≤ j ≤ |V|`, every `f ∈ I_j(T, X)`, and every monomial `α ∈ supp(f)` of maximum total degree, there exists an inclusion-minimal feasible loop set `F` of size `j` such that `x_F` divides `x^α` (proved via low-rank diagonal specializations of `L(T, x(t))` as `t → ∞`).",
+      "lean_theorem": "CorralesValenciaConj411.topDegree_mem_contains_feasible",
+      "lean_statement_sha256": "b03aac2c03bda73fea2b3f18171d640589e8abe3229e4ba855ee84afd382b523",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CorralesValenciaConj411.Sanity.topDegree_mem_contains_feasible_nonvacuous"
+    },
+    {
+      "claim_id": "C7",
+      "informal_statement": "For every finite tree `T`, every `1 ≤ j ≤ |V|`, and every monomial order `m`, the deduplicated set `B_j` generates `I_j(T, X)` over `ℤ[X]` (recovering Theorem 3.6) and is a reduced Gröbner basis of `I_j(T, X)` over `ℤ[X]` with respect to `m` (reduced universal Gröbner basis).",
+      "lean_theorem": "CorralesValenciaConj411.candidateBasis_isReducedUniversalGrobnerBasis",
+      "lean_statement_sha256": "0f1d482a5ea3d87df163719385b21f63f09da4ddbdb66d6b2de8a38f834473f1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CorralesValenciaConj411.Sanity.candidateBasis_isReducedUniversalGrobnerBasis_nonvacuous"
+    },
+    {
+      "claim_id": "C8",
+      "informal_statement": "Conjecture 4.11 of Corrales and Valencia (`arXiv:1504.06239v2`) holds: for every finite tree `T` on linearly ordered vertices `V` and every `1 ≤ j ≤ |V|`, `B_j` is a reduced Gröbner basis of `I_j(T, X)` over `ℤ[X]` with respect to degree lexicographic order (`MonomialOrder.degLex`).",
+      "lean_theorem": "CorralesValenciaConj411.corrales_valencia_conj_4_11",
+      "lean_statement_sha256": "97f1658c8f289cfe6eb3d98f628dd5e40ec6af4432ec049380cc7afa774208dc",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CorralesValenciaConj411.Sanity.corrales_valencia_conj_4_11_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [],
+  "domain_model_checks": [
+    {
+      "decl": "CorralesValenciaConj411.genLaplacian",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Diagonal variables, −1 on adjacent off-diagonal pairs and zero elsewhere give diag(X) − A(T) over ℤ[X]."
+    },
+    {
+      "decl": "CorralesValenciaConj411.matrixMinors",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Independent injections enumerate every j-row and j-column choice, including overlapping images. Permutations change only a unit sign in the span."
+    },
+    {
+      "decl": "CorralesValenciaConj411.criticalIdeal",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Ideal.span uses all Laplacian minors over ℤ[X], including nonprincipal ones. The empty determinant gives the unit ideal at j = 0."
+    },
+    {
+      "decl": "CorralesValenciaConj411.principalMinor",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Both axes use the same subtype F, so the determinant is on F with simultaneous indexing and no sign ambiguity."
+    },
+    {
+      "decl": "CorralesValenciaConj411.indicatorMonomial",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Summing unit exponents over a Finset encodes precisely the product of the distinct variables in F."
+    },
+    {
+      "decl": "CorralesValenciaConj411.IsTwoMatching",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Edge membership excludes diagonal pairs, Sym2 removes orientation and Finset removes duplicates. Each loop adds one to size and two to degree, exhausting its vertex."
+    },
+    {
+      "decl": "CorralesValenciaConj411.IsFeasibleLoopSet",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "The existential ranges over all possible ordinary edge sets for exactly F and j."
+    },
+    {
+      "decl": "CorralesValenciaConj411.IsMinimalFeasibleLoopSet",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Feasibility is mandatory and every feasible proper subset at fixed j is excluded. Incomparable feasible sets can both be minimal."
+    },
+    {
+      "decl": "CorralesValenciaConj411.candidateBasis",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "The set image selects D_F for every inclusion-minimal feasible F, deduplicating values. C1 supplies the sign relation at statement level and C3 fixes the monic normalization."
+    },
+    {
+      "decl": "CorralesValenciaConj411.IsSimplePath",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "A nonempty duplicate-free list with adjacent consecutive vertices permits singletons and encodes an undirected path in either traversal direction."
+    },
+    {
+      "decl": "CorralesValenciaConj411.IsPathCover",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Distinct paths share no vertex and their union contains R. Outside vertices are permitted. Disjointness also precludes counting a reversed path twice."
+    },
+    {
+      "decl": "CorralesValenciaConj411.IsComponentMeeting",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Meeting R gives nonemptiness. Walks avoiding S give connectivity in the deletion graph. Closure under all surviving neighbors forces every reachable vertex into C by induction along walks."
+    },
+    {
+      "decl": "CorralesValenciaConj411.IsComponentsMeetingSet",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Membership iff the component predicate captures all and only relevant components without repetition. Finite V in C5 ensures every component is representable."
+    },
+    {
+      "decl": "CorralesValenciaConj411.leadingTermIdeal",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "The span of the leadingTerm image retains integer coefficients. The image of zero adds no generator of consequence."
+    },
+    {
+      "decl": "CorralesValenciaConj411.IsGrobnerBasis",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Finiteness, nonzero elements, inclusion in I and equality of coefficient-bearing leading-term ideals against all of I are explicit."
+    },
+    {
+      "decl": "CorralesValenciaConj411.IsReducedGrobnerBasis",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Adds exact monicity and excludes divisibility by another leading power product across the entire support of each member. Pointwise order implements the test for every ordered pair of distinct members."
+    }
+  ],
+  "shipped_source_files": 8
+}

@@ -1,0 +1,1250 @@
+{
+  "status": "PASS",
+  "verify_file": "CorralesValenciaConj411/Verify.lean",
+  "print_axioms_statements": 8,
+  "kernel_bound": true,
+  "spec_footguns": [],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 8,
+    "exact_lean_claims": 8,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 8,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "CorralesValenciaConj411",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "CorralesValenciaConj411/Sanity.lean",
+  "source_files": 8,
+  "sources_sha256": "750276008dd13fda176b880f718f794b71a7b9993ff1e498ffc348455b81cc3c",
+  "per_file_sha256": {
+    "CorralesValenciaConj411.lean": "442ebd9181573c6e25c8aff8e3fd2e5137f7973543c6856657478fe6a700c281",
+    "CorralesValenciaConj411/Defs.lean": "a1cc1b9cc673ee5eded7654178c6cbb115cea24c43092355023fe1a0f78254db",
+    "CorralesValenciaConj411/GroebnerBasis.lean": "540525ea0001b93c7b71bee81590e62dba406964e5f1eedaa34167b796668c04",
+    "CorralesValenciaConj411/Minors.lean": "35aeea941d14b19a9076ae0ec12450a5c6af646ddef827c9cfc81c0d103c9d02",
+    "CorralesValenciaConj411/PathCover.lean": "6f11217472328a4a426040a71feaef7ed94fe4d179fce832968861da840a70af",
+    "CorralesValenciaConj411/Sanity.lean": "4b5dd0bd165cb50ca986e7e225b520028a4e44eb48d35af362e0364459b9a6e2",
+    "CorralesValenciaConj411/Specialization.lean": "aa022ef1a5f3004e91f2d60280493bfbb7f5ed6052dc86af6adc5749c3136a0a",
+    "CorralesValenciaConj411/Verify.lean": "82afe0aaaadbc696f83d86c73dd4d4f7054ad266d6dd4637ad4f785221ee3a3c"
+  },
+  "inputs_sha256": {
+    "CorralesValenciaConj411/Verify.lean": "82afe0aaaadbc696f83d86c73dd4d4f7054ad266d6dd4637ad4f785221ee3a3c",
+    "CorralesValenciaConj411.lean": "442ebd9181573c6e25c8aff8e3fd2e5137f7973543c6856657478fe6a700c281",
+    "CorralesValenciaConj411/Defs.lean": "a1cc1b9cc673ee5eded7654178c6cbb115cea24c43092355023fe1a0f78254db",
+    "CorralesValenciaConj411/GroebnerBasis.lean": "540525ea0001b93c7b71bee81590e62dba406964e5f1eedaa34167b796668c04",
+    "CorralesValenciaConj411/Minors.lean": "35aeea941d14b19a9076ae0ec12450a5c6af646ddef827c9cfc81c0d103c9d02",
+    "CorralesValenciaConj411/PathCover.lean": "6f11217472328a4a426040a71feaef7ed94fe4d179fce832968861da840a70af",
+    "CorralesValenciaConj411/Specialization.lean": "aa022ef1a5f3004e91f2d60280493bfbb7f5ed6052dc86af6adc5749c3136a0a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "206eb671cba7e8c4fbd52dd82a40c82cee518447fa2c6695c4c3cc4edb5751af"
+  },
+  "per_file_code_signatures": {
+    "CorralesValenciaConj411.lean": {
+      "code_sha256": "dd626d0067aa8db2c631e228889e9544903a980de9c4a4f5426b70f5c43897ee",
+      "code_lines": 6,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CorralesValenciaConj411/Defs.lean": {
+      "code_sha256": "8168cc0ff67965e76bcee91b9fe9cc84f04d73be090456b6653d299fd3484708",
+      "code_lines": 65,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CorralesValenciaConj411/GroebnerBasis.lean": {
+      "code_sha256": "a8cbe6f60c2051dceb94bfc67c9a312217e493891c971f9277943c8c8c073116",
+      "code_lines": 149,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CorralesValenciaConj411/Minors.lean": {
+      "code_sha256": "c26233a7b5a4926e73cbc0d3f829583cd08d45b46530ed6e867a390edc00906b",
+      "code_lines": 980,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          219,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ],
+        [
+          350,
+          false,
+          "decl_doc"
+        ],
+        [
+          517,
+          false,
+          "decl_doc"
+        ],
+        [
+          961,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CorralesValenciaConj411/PathCover.lean": {
+      "code_sha256": "f0bdda4edf1e4e95c44aad1affa23c3860094ee847d5aa9362bfc1399a6a02a0",
+      "code_lines": 1701,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          402,
+          false,
+          "decl_doc"
+        ],
+        [
+          553,
+          false,
+          "decl_doc"
+        ],
+        [
+          809,
+          false,
+          "decl_doc"
+        ],
+        [
+          818,
+          false,
+          "decl_doc"
+        ],
+        [
+          1668,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CorralesValenciaConj411/Sanity.lean": {
+      "code_sha256": "4a4036396ac7e9590bf8e2410571241b3ba2b782643dd5071dbe5bff92ea7440",
+      "code_lines": 404,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "mod_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CorralesValenciaConj411/Specialization.lean": {
+      "code_sha256": "4d27190314fc5569060a581f8ea81a270b9135da7220ba496d7204b3857fe55b",
+      "code_lines": 974,
+      "doc_slots": [
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          151,
+          false,
+          "decl_doc"
+        ],
+        [
+          361,
+          false,
+          "decl_doc"
+        ],
+        [
+          912,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CorralesValenciaConj411/Verify.lean": {
+      "code_sha256": "1465b70d584331076fa19571b57d1e1241a87812b681f255526d437a327b62f2",
+      "code_lines": 10,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "206eb671cba7e8c4fbd52dd82a40c82cee518447fa2c6695c4c3cc4edb5751af",
+    "lakefile.toml": "cac1aedc81e173420193cff548f6c4e207733cf3429700229929c8b5948ee3de"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "CorralesValenciaConj411.Sanity.feasibleLoopSet_iff_pathCover_nonvacuous",
+      "CorralesValenciaConj411.Sanity.sanity_neg_isComponentsMeetingSet_empty",
+      "CorralesValenciaConj411.Sanity.sanity_pos_genLaplacian_diag",
+      "CorralesValenciaConj411.Sanity.sanity_neg_criticalIdeal_P1",
+      "CorralesValenciaConj411.Sanity.sanity_neg_isFeasibleLoopSet_P2",
+      "CorralesValenciaConj411.Sanity.sanity_neg_isGrobnerBasis_empty",
+      "CorralesValenciaConj411.Sanity.pathCover_minmax_nonvacuous",
+      "CorralesValenciaConj411.Sanity.sanity_neg_principalMinor_singleton",
+      "CorralesValenciaConj411.Sanity.sanity_pos_isComponentMeeting_P2",
+      "CorralesValenciaConj411.Sanity.sanity_pos_principalMinor_empty",
+      "CorralesValenciaConj411.Sanity.sanity_pos_isReducedGrobnerBasis_P1",
+      "CorralesValenciaConj411.Sanity.sanity_pos_isMinimalFeasibleLoopSet_P2",
+      "CorralesValenciaConj411.Sanity.sanity_neg_isComponentMeeting_notMax",
+      "CorralesValenciaConj411.Sanity.sanity_pos_isPathCover_P2",
+      "CorralesValenciaConj411.Sanity.sanity_pos_leadingTermIdeal_X0",
+      "CorralesValenciaConj411.Sanity.sanity_neg_indicatorMonomial_empty",
+      "CorralesValenciaConj411.Sanity.candidateBasis_isReducedUniversalGrobnerBasis_nonvacuous",
+      "CorralesValenciaConj411.Sanity.sanity_neg_candidateBasis_P2",
+      "CorralesValenciaConj411.Sanity.sanity_neg_leadingTermIdeal_one",
+      "CorralesValenciaConj411.Sanity.twoMatching_minor_eq_pm_principalMinor_nonvacuous",
+      "CorralesValenciaConj411.Sanity.corrales_valencia_conj_4_11_nonvacuous",
+      "CorralesValenciaConj411.Sanity.sanity_pos_candidateBasis_P2",
+      "CorralesValenciaConj411.Sanity.principalMinor_mem_criticalIdeal_nonvacuous",
+      "CorralesValenciaConj411.Sanity.principalMinor_leadingTerm_universal_nonvacuous",
+      "CorralesValenciaConj411.Sanity.topDegree_mem_contains_feasible_nonvacuous",
+      "CorralesValenciaConj411.Sanity.sanity_neg_isReducedGrobnerBasis_nonMonic",
+      "CorralesValenciaConj411.Sanity.sanity_pos_isFeasibleLoopSet_P2",
+      "CorralesValenciaConj411.Sanity.sanity_neg_genLaplacian_adj",
+      "CorralesValenciaConj411.Sanity.sanity_pos_indicatorMonomial_mem",
+      "CorralesValenciaConj411.Sanity.sanity_pos_criticalIdeal_P1",
+      "CorralesValenciaConj411.Sanity.sanity_pos_isSimplePath_P2",
+      "CorralesValenciaConj411.Sanity.sanity_pos_isComponentsMeetingSet_P2",
+      "CorralesValenciaConj411.Sanity.sanity_neg_isMinimalFeasibleLoopSet_P2",
+      "CorralesValenciaConj411.Sanity.sanity_pos_matrixMinors_P1",
+      "CorralesValenciaConj411.Sanity.sanity_neg_isSimplePath_dup",
+      "CorralesValenciaConj411.Sanity.sanity_neg_matrixMinors_P1",
+      "CorralesValenciaConj411.Sanity.sanity_pos_isTwoMatching_P2",
+      "CorralesValenciaConj411.Sanity.sanity_neg_isTwoMatching_loopConflict",
+      "CorralesValenciaConj411.Sanity.sanity_neg_isPathCover_empty",
+      "CorralesValenciaConj411.Sanity.sanity_pos_isGrobnerBasis_P1"
+    ],
+    "nonvacuous_witnesses": 8,
+    "positive_tests": 16,
+    "negative_tests": 16,
+    "errors": []
+  },
+  "declarations_verified": 8,
+  "axioms_stdout_sha256": "5440ad8d914b2c3a17648b0fc655d4824a90753616b79423c48b68504b67b478",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "CorralesValenciaConj411.twoMatching_minor_eq_pm_principalMinor": "∀ {V : Type} [Fintype V] [inst : DecidableEq V] (T : SimpleGraph V) [inst_1 : DecidableRel T.Adj],   T.IsTree →     ∀ (j : Nat) (E : Finset (Sym2 V)) (F : Finset V),       CorralesValenciaConj411.IsTwoMatching T j E F →         Exists fun r =>           Exists fun c =>             Or               (Eq                 ((CorralesValenciaConj411.genLaplacian T).submatrix (Function.instFunLikeEmbedding.coe r)                     (Function.instFunLikeEmbedding.coe c)).det                 (CorralesValenciaConj411.principalMinor T F))               (Eq                 ((CorralesValenciaConj411.genLaplacian T).submatrix (Function.instFunLikeEmbedding.coe r)                     (Function.instFunLikeEmbedding.coe c)).det                 (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (CorralesValenciaConj411.principalMinor T F)))",
+      "CorralesValenciaConj411.principalMinor_mem_criticalIdeal": "∀ {V : Type} [Fintype V] [inst : DecidableEq V] (T : SimpleGraph V) [inst_1 : DecidableRel T.Adj],   T.IsTree →     ∀ (j : Nat) (F : Finset V),       CorralesValenciaConj411.IsFeasibleLoopSet T j F →         SetLike.instMembership.mem (CorralesValenciaConj411.criticalIdeal T j)           (CorralesValenciaConj411.principalMinor T F)",
+      "CorralesValenciaConj411.principalMinor_leadingTerm_universal": "∀ {V : Type} [inst : DecidableEq V] (T : SimpleGraph V) [inst_1 : DecidableRel T.Adj] (F : Finset V)   (m : MonomialOrder V),   And (Eq (m.degree (CorralesValenciaConj411.principalMinor T F)) (CorralesValenciaConj411.indicatorMonomial F))     (And (Eq (m.leadingCoeff (CorralesValenciaConj411.principalMinor T F)) 1)       (∀ (c : Finsupp V Nat),         SetLike.instMembership.mem (CorralesValenciaConj411.principalMinor T F).support c →           Finsupp.instLE.le c (CorralesValenciaConj411.indicatorMonomial F)))",
+      "CorralesValenciaConj411.feasibleLoopSet_iff_pathCover": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] (T : SimpleGraph V),   T.IsTree →     ∀ (j : Nat),       instLENat.le j (Fintype.card V) →         ∀ (B : Finset V),           Iff (Exists fun F => And (Finset.instPartialOrder.le F B) (CorralesValenciaConj411.IsFeasibleLoopSet T j F))             (Exists fun P =>               And (CorralesValenciaConj411.IsPathCover T (Finset.instSDiff.sdiff Finset.univ B) P)                 (instLENat.le (instHAdd.hAdd P.card j) (Fintype.card V)))",
+      "CorralesValenciaConj411.pathCover_minmax": "∀ {V : Type} [Fintype V] [DecidableEq V] (T : SimpleGraph V),   T.IsTree →     ∀ (R : Finset V),       And         (∀ (P : Finset (List V)) (S : Finset V) (K : Finset (Finset V)),           CorralesValenciaConj411.IsPathCover T R P →             CorralesValenciaConj411.IsComponentsMeetingSet T S R K → instLENat.le K.card (instHAdd.hAdd P.card S.card))         (Exists fun P =>           Exists fun S =>             Exists fun K =>               And (CorralesValenciaConj411.IsPathCover T R P)                 (And (CorralesValenciaConj411.IsComponentsMeetingSet T S R K)                   (Eq K.card (instHAdd.hAdd P.card S.card))))",
+      "CorralesValenciaConj411.topDegree_mem_contains_feasible": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] (T : SimpleGraph V) [inst_2 : DecidableRel T.Adj],   T.IsTree →     ∀ (j : Nat),       instLENat.le 1 j →         instLENat.le j (Fintype.card V) →           ∀ (f : MvPolynomial V Int),             SetLike.instMembership.mem (CorralesValenciaConj411.criticalIdeal T j) f →               ∀ (α : Finsupp V Nat),                 SetLike.instMembership.mem f.support α →                   (∀ (β : Finsupp V Nat),                       SetLike.instMembership.mem f.support β → instLENat.le (β.sum fun x e => e) (α.sum fun x e => e)) →                     Exists fun F =>                       And (CorralesValenciaConj411.IsMinimalFeasibleLoopSet T j F)                         (Finsupp.instLE.le (CorralesValenciaConj411.indicatorMonomial F) α)",
+      "CorralesValenciaConj411.candidateBasis_isReducedUniversalGrobnerBasis": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] (T : SimpleGraph V) [inst_2 : DecidableRel T.Adj],   T.IsTree →     ∀ (j : Nat),       instLENat.le 1 j →         instLENat.le j (Fintype.card V) →           ∀ (m : MonomialOrder V),             And               (Eq (Ideal.span (CorralesValenciaConj411.candidateBasis T j)) (CorralesValenciaConj411.criticalIdeal T j))               (CorralesValenciaConj411.IsReducedGrobnerBasis m (CorralesValenciaConj411.criticalIdeal T j)                 (CorralesValenciaConj411.candidateBasis T j))",
+      "CorralesValenciaConj411.corrales_valencia_conj_4_11": "∀ {V : Type} [inst : Fintype V] [inst_1 : LinearOrder V] (T : SimpleGraph V) [inst_2 : DecidableRel T.Adj],   T.IsTree →     ∀ (j : Nat),       instLENat.le 1 j →         instLENat.le j (Fintype.card V) →           CorralesValenciaConj411.IsReducedGrobnerBasis MonomialOrder.degLex (CorralesValenciaConj411.criticalIdeal T j)             (CorralesValenciaConj411.candidateBasis T j)"
+    },
+    "verify_axiom_queries_count": 8,
+    "trusted_definition_surface": [
+      "CorralesValenciaConj411.IsComponentMeeting (CorralesValenciaConj411.Defs)",
+      "CorralesValenciaConj411.IsComponentsMeetingSet (CorralesValenciaConj411.Defs)",
+      "CorralesValenciaConj411.IsFeasibleLoopSet (CorralesValenciaConj411.Defs)",
+      "CorralesValenciaConj411.IsGrobnerBasis (CorralesValenciaConj411.Defs)",
+      "CorralesValenciaConj411.IsMinimalFeasibleLoopSet (CorralesValenciaConj411.Defs)",
+      "CorralesValenciaConj411.IsPathCover (CorralesValenciaConj411.Defs)",
+      "CorralesValenciaConj411.IsReducedGrobnerBasis (CorralesValenciaConj411.Defs)",
+      "CorralesValenciaConj411.IsSimplePath (CorralesValenciaConj411.Defs)",
+      "CorralesValenciaConj411.IsTwoMatching (CorralesValenciaConj411.Defs)",
+      "CorralesValenciaConj411.candidateBasis (CorralesValenciaConj411.Defs)",
+      "CorralesValenciaConj411.criticalIdeal (CorralesValenciaConj411.Defs)",
+      "CorralesValenciaConj411.genLaplacian (CorralesValenciaConj411.Defs)",
+      "CorralesValenciaConj411.indicatorMonomial (CorralesValenciaConj411.Defs)",
+      "CorralesValenciaConj411.leadingTermIdeal (CorralesValenciaConj411.Defs)",
+      "CorralesValenciaConj411.matrixMinors (CorralesValenciaConj411.Defs)",
+      "CorralesValenciaConj411.principalMinor (CorralesValenciaConj411.Defs)"
+    ],
+    "custom_definition_count": 16,
+    "spec_comparator_checked": 24,
+    "spec_comparator_theorems_checked": 8,
+    "spec_comparator_definitions_checked": 16,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "CorralesValenciaConj411.twoMatching_minor_eq_pm_principalMinor": "∀ {V : Type} [Fintype V] [inst : DecidableEq V] (T : SimpleGraph V) [inst_1 : DecidableRel T.Adj], T.IsTree → ∀ (j : ℕ) (E : Finset (Sym2 V)) (F : Finset V), CorralesValenciaConj411.IsTwoMatching T j E F → ∃ (r : Fin j ↪ V) (c : Fin j ↪ V), ((CorralesValenciaConj411.genLaplacian T).submatrix ⇑r ⇑c).det = CorralesValenciaConj411.principalMinor T F ∨ ((CorralesValenciaConj411.genLaplacian T).submatrix ⇑r ⇑c).det = -CorralesValenciaConj411.principalMinor T F",
+      "CorralesValenciaConj411.principalMinor_mem_criticalIdeal": "∀ {V : Type} [Fintype V] [inst : DecidableEq V] (T : SimpleGraph V) [inst_1 : DecidableRel T.Adj], T.IsTree → ∀ (j : ℕ) (F : Finset V), CorralesValenciaConj411.IsFeasibleLoopSet T j F → CorralesValenciaConj411.principalMinor T F ∈ CorralesValenciaConj411.criticalIdeal T j",
+      "CorralesValenciaConj411.principalMinor_leadingTerm_universal": "∀ {V : Type} [inst : DecidableEq V] (T : SimpleGraph V) [inst_1 : DecidableRel T.Adj] (F : Finset V) (m : MonomialOrder V), m.degree (CorralesValenciaConj411.principalMinor T F) = CorralesValenciaConj411.indicatorMonomial F ∧ m.leadingCoeff (CorralesValenciaConj411.principalMinor T F) = 1 ∧ ∀ c ∈ (CorralesValenciaConj411.principalMinor T F).support, c ≤ CorralesValenciaConj411.indicatorMonomial F",
+      "CorralesValenciaConj411.feasibleLoopSet_iff_pathCover": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] (T : SimpleGraph V), T.IsTree → ∀ j ≤ Fintype.card V, ∀ (B : Finset V), (∃ F ⊆ B, CorralesValenciaConj411.IsFeasibleLoopSet T j F) ↔ ∃ (P : Finset (List V)), CorralesValenciaConj411.IsPathCover T (Finset.univ \\ B) P ∧ P.card + j ≤ Fintype.card V",
+      "CorralesValenciaConj411.pathCover_minmax": "∀ {V : Type} [Fintype V] [DecidableEq V] (T : SimpleGraph V), T.IsTree → ∀ (R : Finset V), (∀ (P : Finset (List V)) (S : Finset V) (K : Finset (Finset V)), CorralesValenciaConj411.IsPathCover T R P → CorralesValenciaConj411.IsComponentsMeetingSet T S R K → K.card ≤ P.card + S.card) ∧ ∃ (P : Finset (List V)) (S : Finset V) (K : Finset (Finset V)), CorralesValenciaConj411.IsPathCover T R P ∧ CorralesValenciaConj411.IsComponentsMeetingSet T S R K ∧ K.card = P.card + S.card",
+      "CorralesValenciaConj411.topDegree_mem_contains_feasible": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] (T : SimpleGraph V) [inst_2 : DecidableRel T.Adj], T.IsTree → ∀ (j : ℕ), 1 ≤ j → j ≤ Fintype.card V → ∀ f ∈ CorralesValenciaConj411.criticalIdeal T j, ∀ α ∈ f.support, (∀ β ∈ f.support, (β.sum fun (x : V) (e : ℕ) => e) ≤ α.sum fun (x : V) (e : ℕ) => e) → ∃ (F : Finset V), CorralesValenciaConj411.IsMinimalFeasibleLoopSet T j F ∧ CorralesValenciaConj411.indicatorMonomial F ≤ α",
+      "CorralesValenciaConj411.candidateBasis_isReducedUniversalGrobnerBasis": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] (T : SimpleGraph V) [inst_2 : DecidableRel T.Adj], T.IsTree → ∀ (j : ℕ), 1 ≤ j → j ≤ Fintype.card V → ∀ (m : MonomialOrder V), Ideal.span (CorralesValenciaConj411.candidateBasis T j) = CorralesValenciaConj411.criticalIdeal T j ∧ CorralesValenciaConj411.IsReducedGrobnerBasis m (CorralesValenciaConj411.criticalIdeal T j) (CorralesValenciaConj411.candidateBasis T j)",
+      "CorralesValenciaConj411.corrales_valencia_conj_4_11": "∀ {V : Type} [inst : Fintype V] [inst_1 : LinearOrder V] (T : SimpleGraph V) [inst_2 : DecidableRel T.Adj], T.IsTree → ∀ (j : ℕ), 1 ≤ j → j ≤ Fintype.card V → CorralesValenciaConj411.IsReducedGrobnerBasis MonomialOrder.degLex (CorralesValenciaConj411.criticalIdeal T j) (CorralesValenciaConj411.candidateBasis T j)"
+    },
+    "statement_sha256": {
+      "CorralesValenciaConj411.twoMatching_minor_eq_pm_principalMinor": "8e5a1082b37fe204385f5252dc3af4aabf405872773f40032333ae5e4d363c1c",
+      "CorralesValenciaConj411.principalMinor_mem_criticalIdeal": "fc450e4d039b3b24b229573217865506f14fb084104fcad331baac7a5e84d51b",
+      "CorralesValenciaConj411.principalMinor_leadingTerm_universal": "b9d24a9c2702091a5c9edb4734e92c5f25f705c13995de735ecad0ffe2f3d530",
+      "CorralesValenciaConj411.feasibleLoopSet_iff_pathCover": "afd4af8c41bdce2b79e015f1a99019249e590971f48aba6fd321e5a538febb7d",
+      "CorralesValenciaConj411.pathCover_minmax": "75c31ec02a66535a4e9240bb134dff045d3e3d5f6ab535293a4224bc84b2fbb1",
+      "CorralesValenciaConj411.topDegree_mem_contains_feasible": "b03aac2c03bda73fea2b3f18171d640589e8abe3229e4ba855ee84afd382b523",
+      "CorralesValenciaConj411.candidateBasis_isReducedUniversalGrobnerBasis": "0f1d482a5ea3d87df163719385b21f63f09da4ddbdb66d6b2de8a38f834473f1",
+      "CorralesValenciaConj411.corrales_valencia_conj_4_11": "97f1658c8f289cfe6eb3d98f628dd5e40ec6af4432ec049380cc7afa774208dc"
+    },
+    "binders": {
+      "CorralesValenciaConj411.twoMatching_minor_eq_pm_principalMinor": 10,
+      "CorralesValenciaConj411.principalMinor_mem_criticalIdeal": 9,
+      "CorralesValenciaConj411.principalMinor_leadingTerm_universal": 6,
+      "CorralesValenciaConj411.feasibleLoopSet_iff_pathCover": 8,
+      "CorralesValenciaConj411.pathCover_minmax": 6,
+      "CorralesValenciaConj411.topDegree_mem_contains_feasible": 14,
+      "CorralesValenciaConj411.candidateBasis_isReducedUniversalGrobnerBasis": 10,
+      "CorralesValenciaConj411.corrales_valencia_conj_4_11": 9
+    },
+    "witness_coverage": {
+      "CorralesValenciaConj411.twoMatching_minor_eq_pm_principalMinor": "required",
+      "CorralesValenciaConj411.principalMinor_mem_criticalIdeal": "required",
+      "CorralesValenciaConj411.principalMinor_leadingTerm_universal": "required",
+      "CorralesValenciaConj411.feasibleLoopSet_iff_pathCover": "required",
+      "CorralesValenciaConj411.pathCover_minmax": "required",
+      "CorralesValenciaConj411.topDegree_mem_contains_feasible": "required",
+      "CorralesValenciaConj411.candidateBasis_isReducedUniversalGrobnerBasis": "required",
+      "CorralesValenciaConj411.corrales_valencia_conj_4_11": "required"
+    },
+    "nonvacuity": {
+      "CorralesValenciaConj411.twoMatching_minor_eq_pm_principalMinor": "∃ (V : Type) (inst : Fintype V) (inst : DecidableEq V) (T : SimpleGraph V) (inst_1 : DecidableRel T.Adj) (_ : T.IsTree) (j : ℕ) (E : Finset (Sym2 V)) (F : Finset V) (_ : CorralesValenciaConj411.IsTwoMatching T j E F), True",
+      "CorralesValenciaConj411.principalMinor_mem_criticalIdeal": "∃ (V : Type) (inst : Fintype V) (inst : DecidableEq V) (T : SimpleGraph V) (inst_1 : DecidableRel T.Adj) (_ : T.IsTree) (j : ℕ) (F : Finset V) (_ : CorralesValenciaConj411.IsFeasibleLoopSet T j F), True",
+      "CorralesValenciaConj411.principalMinor_leadingTerm_universal": "∃ (V : Type) (inst : DecidableEq V) (T : SimpleGraph V) (inst : DecidableRel T.Adj) (F : Finset V) (m : MonomialOrder V), True",
+      "CorralesValenciaConj411.feasibleLoopSet_iff_pathCover": "∃ (V : Type) (inst : Fintype V) (inst_1 : DecidableEq V) (T : SimpleGraph V) (_ : T.IsTree) (j : ℕ) (_ : j ≤ Fintype.card V) (B : Finset V), True",
+      "CorralesValenciaConj411.pathCover_minmax": "∃ (V : Type) (inst : Fintype V) (inst : DecidableEq V) (T : SimpleGraph V) (_ : T.IsTree) (R : Finset V), True",
+      "CorralesValenciaConj411.topDegree_mem_contains_feasible": "∃ (V : Type) (inst : Fintype V) (inst_1 : DecidableEq V) (T : SimpleGraph V) (inst_2 : DecidableRel T.Adj) (_ : T.IsTree) (j : ℕ) (_ : 1 ≤ j) (_ : j ≤ Fintype.card V) (f : MvPolynomial V ℤ) (_ : f ∈ CorralesValenciaConj411.criticalIdeal T j) (α : V →₀ ℕ) (_ : α ∈ f.support) (_ : ∀ β ∈ f.support, (β.sum fun (x : V) (e : ℕ) => e) ≤ α.sum fun (x : V) (e : ℕ) => e), True",
+      "CorralesValenciaConj411.candidateBasis_isReducedUniversalGrobnerBasis": "∃ (V : Type) (inst : Fintype V) (inst_1 : DecidableEq V) (T : SimpleGraph V) (inst_2 : DecidableRel T.Adj) (_ : T.IsTree) (j : ℕ) (_ : 1 ≤ j) (_ : j ≤ Fintype.card V) (m : MonomialOrder V), True",
+      "CorralesValenciaConj411.corrales_valencia_conj_4_11": "∃ (V : Type) (inst : Fintype V) (inst_1 : LinearOrder V) (T : SimpleGraph V) (inst_2 : DecidableRel T.Adj) (_ : T.IsTree) (j : ℕ) (_ : 1 ≤ j) (_ : j ≤ Fintype.card V), True"
+    },
+    "witnesses": {
+      "CorralesValenciaConj411.candidateBasis_isReducedUniversalGrobnerBasis": [
+        "CorralesValenciaConj411.Sanity.candidateBasis_isReducedUniversalGrobnerBasis_nonvacuous"
+      ],
+      "CorralesValenciaConj411.corrales_valencia_conj_4_11": [
+        "CorralesValenciaConj411.Sanity.corrales_valencia_conj_4_11_nonvacuous"
+      ],
+      "CorralesValenciaConj411.feasibleLoopSet_iff_pathCover": [
+        "CorralesValenciaConj411.Sanity.feasibleLoopSet_iff_pathCover_nonvacuous"
+      ],
+      "CorralesValenciaConj411.pathCover_minmax": [
+        "CorralesValenciaConj411.Sanity.pathCover_minmax_nonvacuous"
+      ],
+      "CorralesValenciaConj411.principalMinor_leadingTerm_universal": [
+        "CorralesValenciaConj411.Sanity.principalMinor_leadingTerm_universal_nonvacuous"
+      ],
+      "CorralesValenciaConj411.principalMinor_mem_criticalIdeal": [
+        "CorralesValenciaConj411.Sanity.principalMinor_mem_criticalIdeal_nonvacuous"
+      ],
+      "CorralesValenciaConj411.topDegree_mem_contains_feasible": [
+        "CorralesValenciaConj411.Sanity.topDegree_mem_contains_feasible_nonvacuous"
+      ],
+      "CorralesValenciaConj411.twoMatching_minor_eq_pm_principalMinor": [
+        "CorralesValenciaConj411.Sanity.twoMatching_minor_eq_pm_principalMinor_nonvacuous"
+      ]
+    },
+    "surface": [
+      "CorralesValenciaConj411.principalMinor",
+      "CorralesValenciaConj411.genLaplacian",
+      "CorralesValenciaConj411.IsTwoMatching",
+      "CorralesValenciaConj411.criticalIdeal",
+      "CorralesValenciaConj411.matrixMinors",
+      "CorralesValenciaConj411.IsFeasibleLoopSet",
+      "CorralesValenciaConj411.indicatorMonomial",
+      "CorralesValenciaConj411.IsPathCover",
+      "CorralesValenciaConj411.IsSimplePath",
+      "CorralesValenciaConj411.IsComponentsMeetingSet",
+      "CorralesValenciaConj411.IsComponentMeeting",
+      "CorralesValenciaConj411.IsMinimalFeasibleLoopSet",
+      "CorralesValenciaConj411.IsReducedGrobnerBasis",
+      "CorralesValenciaConj411.IsGrobnerBasis",
+      "CorralesValenciaConj411.leadingTermIdeal",
+      "CorralesValenciaConj411.candidateBasis"
+    ],
+    "domain_model_surface": [
+      "CorralesValenciaConj411.principalMinor",
+      "CorralesValenciaConj411.genLaplacian",
+      "CorralesValenciaConj411.IsTwoMatching",
+      "CorralesValenciaConj411.criticalIdeal",
+      "CorralesValenciaConj411.matrixMinors",
+      "CorralesValenciaConj411.IsFeasibleLoopSet",
+      "CorralesValenciaConj411.indicatorMonomial",
+      "CorralesValenciaConj411.IsPathCover",
+      "CorralesValenciaConj411.IsSimplePath",
+      "CorralesValenciaConj411.IsComponentsMeetingSet",
+      "CorralesValenciaConj411.IsComponentMeeting",
+      "CorralesValenciaConj411.IsMinimalFeasibleLoopSet",
+      "CorralesValenciaConj411.IsReducedGrobnerBasis",
+      "CorralesValenciaConj411.IsGrobnerBasis",
+      "CorralesValenciaConj411.leadingTermIdeal",
+      "CorralesValenciaConj411.candidateBasis"
+    ],
+    "footguns": [],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CorralesValenciaConj411.Sanity.feasibleLoopSet_iff_pathCover_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x_1 : DecidableEq V) (T : SimpleGraph V) (_ : T.IsTree) (j : ℕ) (_ : j ≤ Fintype.card V) (x : Finset V), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.IsComponentsMeetingSet",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_isComponentsMeetingSet_empty",
+        "statement": "¬CorralesValenciaConj411.IsComponentsMeetingSet CorralesValenciaConj411.Sanity.P2 ∅ {0} ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.genLaplacian",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_genLaplacian_diag",
+        "statement": "CorralesValenciaConj411.genLaplacian CorralesValenciaConj411.Sanity.P2 0 0 = MvPolynomial.X 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.criticalIdeal",
+          "CorralesValenciaConj411.Sanity.P1"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_criticalIdeal_P1",
+        "statement": "1 ∉ CorralesValenciaConj411.criticalIdeal CorralesValenciaConj411.Sanity.P1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.IsFeasibleLoopSet",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_isFeasibleLoopSet_P2",
+        "statement": "¬CorralesValenciaConj411.IsFeasibleLoopSet CorralesValenciaConj411.Sanity.P2 2 ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.IsGrobnerBasis",
+          "CorralesValenciaConj411.criticalIdeal",
+          "CorralesValenciaConj411.Sanity.P1"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_isGrobnerBasis_empty",
+        "statement": "¬CorralesValenciaConj411.IsGrobnerBasis MonomialOrder.degLex (CorralesValenciaConj411.criticalIdeal CorralesValenciaConj411.Sanity.P1 1) ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CorralesValenciaConj411.Sanity.pathCover_minmax_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x : DecidableEq V) (T : SimpleGraph V) (_ : T.IsTree) (x : Finset V), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.principalMinor",
+          "CorralesValenciaConj411.Sanity.P1"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_principalMinor_singleton",
+        "statement": "CorralesValenciaConj411.principalMinor CorralesValenciaConj411.Sanity.P1 {0} ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.IsComponentMeeting",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_isComponentMeeting_P2",
+        "statement": "CorralesValenciaConj411.IsComponentMeeting CorralesValenciaConj411.Sanity.P2 ∅ {0} {0, 1}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.principalMinor",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_principalMinor_empty",
+        "statement": "CorralesValenciaConj411.principalMinor CorralesValenciaConj411.Sanity.P2 ∅ = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.IsReducedGrobnerBasis",
+          "CorralesValenciaConj411.criticalIdeal",
+          "CorralesValenciaConj411.Sanity.P1"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_isReducedGrobnerBasis_P1",
+        "statement": "CorralesValenciaConj411.IsReducedGrobnerBasis MonomialOrder.degLex (CorralesValenciaConj411.criticalIdeal CorralesValenciaConj411.Sanity.P1 1) {MvPolynomial.X 0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.IsMinimalFeasibleLoopSet",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_isMinimalFeasibleLoopSet_P2",
+        "statement": "CorralesValenciaConj411.IsMinimalFeasibleLoopSet CorralesValenciaConj411.Sanity.P2 1 ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.IsComponentMeeting",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_isComponentMeeting_notMax",
+        "statement": "¬CorralesValenciaConj411.IsComponentMeeting CorralesValenciaConj411.Sanity.P2 ∅ {0} {0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.IsPathCover",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_isPathCover_P2",
+        "statement": "CorralesValenciaConj411.IsPathCover CorralesValenciaConj411.Sanity.P2 {0, 1} {[0, 1]}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.leadingTermIdeal"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_leadingTermIdeal_X0",
+        "statement": "MvPolynomial.X 0 ∈ CorralesValenciaConj411.leadingTermIdeal MonomialOrder.degLex {MvPolynomial.X 0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.indicatorMonomial"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_indicatorMonomial_empty",
+        "statement": "(CorralesValenciaConj411.indicatorMonomial ∅) 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CorralesValenciaConj411.Sanity.candidateBasis_isReducedUniversalGrobnerBasis_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x_1 : DecidableEq V) (T : SimpleGraph V) (x_2 : DecidableRel T.Adj) (_ : T.IsTree) (j : ℕ) (_ : 1 ≤ j) (_ : j ≤ Fintype.card V) (m : MonomialOrder V), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.candidateBasis",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_candidateBasis_P2",
+        "statement": "MvPolynomial.X 0 ∉ CorralesValenciaConj411.candidateBasis CorralesValenciaConj411.Sanity.P2 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.leadingTermIdeal"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_leadingTermIdeal_one",
+        "statement": "1 ∉ CorralesValenciaConj411.leadingTermIdeal MonomialOrder.degLex {MvPolynomial.X 0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.IsTwoMatching"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.twoMatching_minor_eq_pm_principalMinor_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x : DecidableEq V) (T : SimpleGraph V) (x_1 : DecidableRel T.Adj) (_ : T.IsTree) (j : ℕ) (E : Finset (Sym2 V)) (F : Finset V) (_ : CorralesValenciaConj411.IsTwoMatching T j E F), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CorralesValenciaConj411.Sanity.corrales_valencia_conj_4_11_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x_1 : LinearOrder V) (T : SimpleGraph V) (x_2 : DecidableRel T.Adj) (_ : T.IsTree) (j : ℕ) (_ : 1 ≤ j) (_ : j ≤ Fintype.card V), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.candidateBasis",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_candidateBasis_P2",
+        "statement": "1 ∈ CorralesValenciaConj411.candidateBasis CorralesValenciaConj411.Sanity.P2 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.IsFeasibleLoopSet"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.principalMinor_mem_criticalIdeal_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x : DecidableEq V) (T : SimpleGraph V) (x_1 : DecidableRel T.Adj) (_ : T.IsTree) (j : ℕ) (F : Finset V) (_ : CorralesValenciaConj411.IsFeasibleLoopSet T j F), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CorralesValenciaConj411.Sanity.principalMinor_leadingTerm_universal_nonvacuous",
+        "statement": "∃ (V : Type) (x : DecidableEq V) (T : SimpleGraph V) (x : DecidableRel T.Adj) (F : Finset V) (m : MonomialOrder V), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.criticalIdeal"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.topDegree_mem_contains_feasible_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x_1 : DecidableEq V) (T : SimpleGraph V) (x_2 : DecidableRel T.Adj) (_ : T.IsTree) (j : ℕ) (_ : 1 ≤ j) (_ : j ≤ Fintype.card V) (f : MvPolynomial V ℤ) (_ : f ∈ CorralesValenciaConj411.criticalIdeal T j) (α : V →₀ ℕ) (_ : α ∈ f.support) (_ : ∀ β ∈ f.support, (β.sum fun (x : V) (e : ℕ) => e) ≤ α.sum fun (x : V) (e : ℕ) => e), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.IsReducedGrobnerBasis",
+          "CorralesValenciaConj411.criticalIdeal",
+          "CorralesValenciaConj411.Sanity.P1"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_isReducedGrobnerBasis_nonMonic",
+        "statement": "¬CorralesValenciaConj411.IsReducedGrobnerBasis MonomialOrder.degLex (CorralesValenciaConj411.criticalIdeal CorralesValenciaConj411.Sanity.P1 1) {MvPolynomial.C 2 * MvPolynomial.X 0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.IsFeasibleLoopSet",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_isFeasibleLoopSet_P2",
+        "statement": "CorralesValenciaConj411.IsFeasibleLoopSet CorralesValenciaConj411.Sanity.P2 1 ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.genLaplacian",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_genLaplacian_adj",
+        "statement": "CorralesValenciaConj411.genLaplacian CorralesValenciaConj411.Sanity.P2 0 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.indicatorMonomial"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_indicatorMonomial_mem",
+        "statement": "(CorralesValenciaConj411.indicatorMonomial {0}) 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.criticalIdeal",
+          "CorralesValenciaConj411.Sanity.P1"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_criticalIdeal_P1",
+        "statement": "MvPolynomial.X 0 ∈ CorralesValenciaConj411.criticalIdeal CorralesValenciaConj411.Sanity.P1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.IsSimplePath",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_isSimplePath_P2",
+        "statement": "CorralesValenciaConj411.IsSimplePath CorralesValenciaConj411.Sanity.P2 [0, 1]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.IsComponentsMeetingSet",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_isComponentsMeetingSet_P2",
+        "statement": "CorralesValenciaConj411.IsComponentsMeetingSet CorralesValenciaConj411.Sanity.P2 ∅ {0} {{0, 1}}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.IsMinimalFeasibleLoopSet",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_isMinimalFeasibleLoopSet_P2",
+        "statement": "¬CorralesValenciaConj411.IsMinimalFeasibleLoopSet CorralesValenciaConj411.Sanity.P2 1 {0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.matrixMinors",
+          "CorralesValenciaConj411.genLaplacian",
+          "CorralesValenciaConj411.Sanity.P1"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_matrixMinors_P1",
+        "statement": "MvPolynomial.X 0 ∈ CorralesValenciaConj411.matrixMinors (CorralesValenciaConj411.genLaplacian CorralesValenciaConj411.Sanity.P1) 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.IsSimplePath",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_isSimplePath_dup",
+        "statement": "¬CorralesValenciaConj411.IsSimplePath CorralesValenciaConj411.Sanity.P2 [0, 0]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.matrixMinors",
+          "CorralesValenciaConj411.genLaplacian",
+          "CorralesValenciaConj411.Sanity.P1"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_matrixMinors_P1",
+        "statement": "1 ∉ CorralesValenciaConj411.matrixMinors (CorralesValenciaConj411.genLaplacian CorralesValenciaConj411.Sanity.P1) 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.IsTwoMatching",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_isTwoMatching_P2",
+        "statement": "CorralesValenciaConj411.IsTwoMatching CorralesValenciaConj411.Sanity.P2 1 {s(0, 1)} ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.IsTwoMatching",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_isTwoMatching_loopConflict",
+        "statement": "¬CorralesValenciaConj411.IsTwoMatching CorralesValenciaConj411.Sanity.P2 2 {s(0, 1)} {0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CorralesValenciaConj411.IsPathCover",
+          "CorralesValenciaConj411.Sanity.P2"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_neg_isPathCover_empty",
+        "statement": "¬CorralesValenciaConj411.IsPathCover CorralesValenciaConj411.Sanity.P2 {0} ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CorralesValenciaConj411.IsGrobnerBasis",
+          "CorralesValenciaConj411.criticalIdeal",
+          "CorralesValenciaConj411.Sanity.P1"
+        ],
+        "name": "CorralesValenciaConj411.Sanity.sanity_pos_isGrobnerBasis_P1",
+        "statement": "CorralesValenciaConj411.IsGrobnerBasis MonomialOrder.degLex (CorralesValenciaConj411.criticalIdeal CorralesValenciaConj411.Sanity.P1 1) {MvPolynomial.X 0}"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "CorralesValenciaConj411.Sanity.sanity_pos_candidateBasis_P2",
+        "CorralesValenciaConj411.Sanity.sanity_pos_criticalIdeal_P1",
+        "CorralesValenciaConj411.Sanity.sanity_pos_genLaplacian_diag",
+        "CorralesValenciaConj411.Sanity.sanity_pos_indicatorMonomial_mem",
+        "CorralesValenciaConj411.Sanity.sanity_pos_isComponentMeeting_P2",
+        "CorralesValenciaConj411.Sanity.sanity_pos_isComponentsMeetingSet_P2",
+        "CorralesValenciaConj411.Sanity.sanity_pos_isFeasibleLoopSet_P2",
+        "CorralesValenciaConj411.Sanity.sanity_pos_isGrobnerBasis_P1",
+        "CorralesValenciaConj411.Sanity.sanity_pos_isMinimalFeasibleLoopSet_P2",
+        "CorralesValenciaConj411.Sanity.sanity_pos_isPathCover_P2",
+        "CorralesValenciaConj411.Sanity.sanity_pos_isReducedGrobnerBasis_P1",
+        "CorralesValenciaConj411.Sanity.sanity_pos_isSimplePath_P2",
+        "CorralesValenciaConj411.Sanity.sanity_pos_isTwoMatching_P2",
+        "CorralesValenciaConj411.Sanity.sanity_pos_leadingTermIdeal_X0",
+        "CorralesValenciaConj411.Sanity.sanity_pos_matrixMinors_P1",
+        "CorralesValenciaConj411.Sanity.sanity_pos_principalMinor_empty"
+      ],
+      "negative": [
+        "CorralesValenciaConj411.Sanity.sanity_neg_candidateBasis_P2",
+        "CorralesValenciaConj411.Sanity.sanity_neg_criticalIdeal_P1",
+        "CorralesValenciaConj411.Sanity.sanity_neg_genLaplacian_adj",
+        "CorralesValenciaConj411.Sanity.sanity_neg_indicatorMonomial_empty",
+        "CorralesValenciaConj411.Sanity.sanity_neg_isComponentMeeting_notMax",
+        "CorralesValenciaConj411.Sanity.sanity_neg_isComponentsMeetingSet_empty",
+        "CorralesValenciaConj411.Sanity.sanity_neg_isFeasibleLoopSet_P2",
+        "CorralesValenciaConj411.Sanity.sanity_neg_isGrobnerBasis_empty",
+        "CorralesValenciaConj411.Sanity.sanity_neg_isMinimalFeasibleLoopSet_P2",
+        "CorralesValenciaConj411.Sanity.sanity_neg_isPathCover_empty",
+        "CorralesValenciaConj411.Sanity.sanity_neg_isReducedGrobnerBasis_nonMonic",
+        "CorralesValenciaConj411.Sanity.sanity_neg_isSimplePath_dup",
+        "CorralesValenciaConj411.Sanity.sanity_neg_isTwoMatching_loopConflict",
+        "CorralesValenciaConj411.Sanity.sanity_neg_leadingTermIdeal_one",
+        "CorralesValenciaConj411.Sanity.sanity_neg_matrixMinors_P1",
+        "CorralesValenciaConj411.Sanity.sanity_neg_principalMinor_singleton"
+      ]
+    }
+  }
+}
