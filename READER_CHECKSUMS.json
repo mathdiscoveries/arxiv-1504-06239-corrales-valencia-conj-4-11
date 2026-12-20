@@ -178,9 +178,9 @@
       "path": "CorralesValenciaConj411/fidelity.json",
       "source_sha256": "513bc9bfc0896c74623c97fa6be7d4ad9119a8e43a69648630e22e7f3576ccec",
       "source_lines": 315,
-      "reader_sha256": "6f7d495f5db99457c48733ebeaf6e2ecf0fdf6199ad27be7d9ac95bb88697876",
+      "reader_sha256": "4b8e066f1750f0c01780735a5fc4636600e396860a29763cbdb96df155a60b72",
       "reader_lines": 256,
-      "summary": "standalone reader metadata export; shipped source digests recomputed"
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "CorralesValenciaConj411/receipt.json",
