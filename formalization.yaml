@@ -31,8 +31,8 @@ sources:
     id: "arxiv:1504.06239"
     type: paper
     location: "https://arxiv.org/abs/1504.06239"
-    relationship: background
-    note: "Open-access preprint arXiv:1504.06239v2 (revised 2017-06-12, Zbl arXiv:1504.06239), read in full text (TeX and PDF); defines generalized Laplacian L(T, X), j-critical ideal I_j(T, X) over Z[X], minimal 2-matchings (Definition 2.8), Theorem 3.7 (previewed as Theorem 3.6 in the introduction), and Conjecture 4.11 proved here."
+    relationship: adapts
+    note: "Open-access preprint arXiv:1504.06239v2 (revised 2017-06-12, Zbl arXiv:1504.06239), read in full text (TeX and PDF); defines generalized Laplacian L(T, X), j-critical ideal I_j(T, X) over Z[X], minimal 2-matchings (Definition 2.8), Theorem 3.7 (previewed as Theorem 3.6 in the introduction, whose generator theorem is recovered in Lean), and Conjecture 4.11, which this formalization proves in degree lexicographic order and extends to every monomial order."
   - title: "On the critical ideals of graphs"
     authors:
       - "Hugo Corrales"
