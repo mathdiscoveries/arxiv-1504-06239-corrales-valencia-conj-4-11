@@ -4,7 +4,7 @@ Ideals of Trees (arXiv:1504.06239v2).
 
 Zero third-party dependencies and zero floating-point arithmetic: generates
 all non-isomorphic unlabelled trees on n = 1..9 via canonical AHU encoding,
-verifies Eq. (1), checks multi-order Buchberger S-polynomial reductions over
+checks the path-cover min-max identity, checks multi-order Buchberger S-polynomial reductions over
 Z[X], and checks exact Q Schur-complement rank specializations.
 """
 # Standard Library
@@ -64,7 +64,8 @@ def bit_components(full, adj, gone):
 
 
 def rooted_order(n, adj_list, root=0):
-    """Return (postorder, children_map) for a tree rooted at root."""
+    """Return (reverse breadth-first order, children_map) for a tree rooted
+    at root."""
     parent = {root: None}
     children = {v: [] for v in range(n)}
     order = [root]
@@ -230,7 +231,7 @@ def exact_spec_check(n, adj_list, full, adj, allowed, s_mask, j):
 
 def verify_tree(n, edges, tally, orders=('deglex',), brute_minmax=False,
                 check_spec=False):
-    """Verify Eq. (1), monicity/reducedness, S-polynomial reductions over Z
+    """Check the path-cover min-max identity, monicity/reducedness, S-polynomial reductions over Z
     across all requested monomial orders, and optional exact Q rank
     specializations."""
     full = (1 << n) - 1
@@ -369,7 +370,8 @@ def verify_worked_t7():
     rk2, diag2 = exact_spec_check(n, adj_list, full, adj, b2_mask, s2_mask, 6)
     x3_val = diag2[3]
 
-    # Direct Box 1 check matching the manuscript listing verbatim:
+    # Repeat the arithmetic and the assertion of Box 1, then compare the
+    # value with the one from exact_spec_check:
     t = Fraction(12)
     x = [t**2, t, 3*t**2, Fraction(0),
          Fraction(0), Fraction(0), 7*t**2]
