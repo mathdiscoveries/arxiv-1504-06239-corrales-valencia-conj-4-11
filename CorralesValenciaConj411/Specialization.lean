@@ -96,9 +96,9 @@ private lemma submatrix_det_eq_zero_of_finrank_ker
   rw [Fintype.card_fin] at hle
   omega
 
-/-- Strict diagonal dominance in `ℓ^∞` norm: if `H` has diagonal entries `≥ δ` and off-diagonal
-entries in `{-1, 0}` on a finite set of size `≤ N` with `δ > N`, then `H` is invertible and
-`‖H⁻¹ b‖_∞ ≤ ‖b‖_∞ / (δ - N)`. -/
+/-- Strict diagonal dominance in `ℓ^∞` norm: if a real matrix `H` of size `≤ N` has diagonal entries
+`≥ δ > N` and off-diagonal entries of absolute value `≤ 1`, then `H` is invertible and
+`‖H⁻¹ b‖_∞ ≤ 1 / (δ - N)` for every `b` with `‖b‖_∞ ≤ 1`. -/
 private lemma diag_dominant_invertible_bound
     {ι : Type} [Fintype ι] [DecidableEq ι]
     (H : Matrix ι ι ℝ) (δ : ℝ) (N : ℕ)

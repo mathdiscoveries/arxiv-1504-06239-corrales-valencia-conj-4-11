@@ -40,8 +40,8 @@ sources:
     id: "doi:10.1016/j.laa.2013.10.011"
     type: paper
     location: "https://doi.org/10.1016/j.laa.2013.10.011"
-    relationship: background
-    note: "Linear Algebra and its Applications 439(12):3870-3892 (2013), arxiv:1205.3105 (open-access arXiv:1205.3105v3 read in full text); introduces critical ideals of graphs and computes reduced Gröbner bases for complete graphs, paths, and cycles."
+    relationship: adapts
+    note: "Linear Algebra and its Applications 439(12):3870-3892 (2013), arxiv:1205.3105 (open-access arXiv:1205.3105v3 read in full text); introduces critical ideals of graphs, gives bases for complete graphs and the penultimate cycle ideal, and determines path co-rank, from which the path bases follow. C7 (candidateBasis_isReducedUniversalGrobnerBasis) extends this path case, which rests on Corollary 4.10, to every finite tree and every monomial order."
   - title: "An Introduction to Gröbner Bases"
     authors:
       - "William W. Adams"
@@ -58,8 +58,8 @@ sources:
     id: "arxiv:1710.03386"
     type: paper
     location: "https://arxiv.org/abs/1710.03386"
-    relationship: background
-    note: "Appl. Math. Comput. 358:305-313 (2019), doi:10.1016/j.amc.2019.04.043, arXiv:1710.03386v1 read in full text; recalls M(T) = P(T) = Δ(T) for trees, relates them to algebraic co-rank (Theorem 12, p. 8) and proves ν₂(T) = n − P(T) directly (Proposition 13, p. 8), the full-vertex case of the path-cover statements here; no Gröbner basis for a general tree."
+    relationship: adapts
+    note: "Appl. Math. Comput. 358:305-313 (2019), doi:10.1016/j.amc.2019.04.043, arXiv:1710.03386v1 read in full text; recalls M(T) = P(T) = Δ(T) for trees, relates them to algebraic co-rank (Theorem 12, p. 8) and proves ν₂(T) = n − P(T) directly (Proposition 13, p. 8), the full-vertex case of the path-cover statements here; no Gröbner basis for a general tree. C4 (feasibleLoopSet_iff_pathCover) extends Proposition 13 to prescribed vertex subsets: for B empty, the largest j it allows gives ν₂(T) = n − P(T)."
   - title: "The structure of sandpile groups of outerplanar graphs"
     authors:
       - "Carlos A. Alfaro"
@@ -68,7 +68,7 @@ sources:
     type: paper
     location: "https://arxiv.org/abs/2005.01314"
     relationship: background
-    note: "Preprint arXiv:2005.01314 (2020) read in full text; restates the Corrales-Valencia generator theorem (Lemma 11, p. 8), applies it to sandpile groups of outerplane graphs whose weak dual is a tree (Theorem 12, p. 8), recalls γ(T) = ν₂(T) and the vertex-deletion formula (Remark 14, p. 10), and uses the co-rank characterization of paths (Section 3.1, p. 10); no Gröbner basis for a general tree."
+    note: "Preprint arXiv:2005.01314 (2020) read in full text; restates the Corrales-Valencia generator theorem (Lemma 11, p. 8), applies it to sandpile groups of biconnected outerplane graphs whose weak dual is a tree (Theorem 12, p. 8), recalls γ(T) = ν₂(T) and the vertex-deletion formula (Remark 14, p. 10), and uses the co-rank characterization of paths (Section 3.1, p. 10); no Gröbner basis for a general tree."
   - title: "On the Critical Ideals of Complete Multipartite Graphs"
     authors:
       - "Yibo Gao"
@@ -93,7 +93,7 @@ sources:
     type: paper
     location: "https://doi.org/10.1016/j.disc.2022.113107"
     relationship: background
-    note: "Discrete Mathematics 345(12):113107 (2022), Zbl 1497.13040; metadata and zbMATH abstract verified (paywalled journal PDF not accessed); treats cycles and thick wheels."
+    note: "Discrete Mathematics 345(12):113107 (2022), Zbl 1497.13040; metadata verified and signed zbMATH review consulted (journal PDF not accessed); treats cycles and thick wheels."
   - title: "Algorithmic proof of MaxMult(T) = p(T)"
     authors:
       - "In-Jae Kim"
@@ -109,8 +109,8 @@ sources:
     id: "doi:10.1080/03081089908818608"
     type: paper
     location: "https://doi.org/10.1080/03081089908818608"
-    relationship: background
-    note: "Linear and Multilinear Algebra 46(1-2):139-144 (1999); Crossref metadata verified (full text not accessed); source of M(T) = P(T) = Δ(T) for trees as recalled in arXiv:1710.03386v1, Section 4."
+    relationship: adapts
+    note: "Linear and Multilinear Algebra 46(1-2):139-144 (1999); Crossref metadata verified (full text not accessed); source of M(T) = P(T) = Δ(T) for trees, as quoted in Alfaro and Lin, Section 4 (arXiv:1710.03386v1, p. 8); the original was not read. C5 (pathCover_minmax) extends the part P(T) = Δ(T), the case R = V, to every vertex subset R; the Lean says nothing about the eigenvalue multiplicity M(T)."
   - title: "The Steiner cycle and path cover problem on interval graphs"
     authors:
       - "Ante Ćustić"
@@ -118,8 +118,8 @@ sources:
     id: "arxiv:1802.08577"
     type: paper
     location: "https://arxiv.org/abs/1802.08577"
-    relationship: background
-    note: "J. Comb. Optim. 43(1):226-234 (2022), doi:10.1007/s10878-021-00757-7; preprint arXiv:1802.08577v1 read in full text; Proposition 1 (p. 3) is the separator lower bound for Steiner path covers in general graphs and Theorem 5 (p. 5) proves optimality on interval graphs, not trees."
+    relationship: formalizes
+    note: "J. Comb. Optim. 43(1):226-234 (2022), doi:10.1007/s10878-021-00757-7; preprint arXiv:1802.08577v1 read in full text; Proposition 1 (p. 3) is the separator lower bound for Steiner path covers in general graphs and Theorem 5 (p. 5) proves optimality on interval graphs, not trees. The lemma pathCover_minmax_le formalizes Proposition 1 for finite simple graphs, with any vertex set S in place of a cutset, and gives the inequality in C5 (pathCover_minmax). The equality on trees in C5 is proved separately and is not in the paper."
   - title: "Determinantal Ideals of Graphs"
     authors:
       - "Carlos A. Alfaro"

@@ -18,13 +18,14 @@ import Mathlib.Tactic.Ring
 # Candidate Minors and Universal Leading Terms (`CorralesValenciaConj411.Minors`)
 
 Proves the first three compared theorems of `CorralesValenciaConj411`:
-* `principalMinor_leadingTerm_universal`: for every graph `T`, subset `F ⊆ V`, and monomial
-  order `m`, `D_F = det L(T, X)[F, F]` has leading monomial `x_F`, leading coefficient `1`,
-  and every monomial in its support divides `x_F`.
+* `principalMinor_leadingTerm_universal`: for every simple graph `T`, finite subset `F ⊆ V`,
+  and monomial order `m`, `D_F = det L(T, X)[F, F]` has leading monomial `x_F`, leading
+  coefficient `1`, and every monomial in its support divides `x_F`.
 * `twoMatching_minor_eq_pm_principalMinor`: the tree edge-cut flow proof of Lemma 3.2 of
   Corrales and Valencia (`arXiv:1504.06239v2`), showing that orienting the non-loop paths of
   any size-`j` `2`-matching `(E, F)` yields a `j × j` minor of `L(T, X)` equal to `±D_F`.
-* `principalMinor_mem_criticalIdeal`: `D_F ∈ I_j(T, X)` for every feasible loop set `F`.
+* `principalMinor_mem_criticalIdeal`: `D_F ∈ I_j(T, X)` for every finite tree `T` and every loop set
+  `F` that is feasible of size `j`.
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 -/
@@ -226,8 +227,8 @@ private lemma principalMinor_support_le {V : Type} [DecidableEq V]
   rw [Finset.mem_singleton] at hsub
   exact hsub ▸ hd_le
 
-/-- C3 (Universal monic leading term): For every graph `T`, every vertex subset `F`, and every
-monomial order `m`, `D_F` has leading monomial `x_F`, leading coefficient `1`, and every
+/-- C3 (Universal monic leading term): For every simple graph `T`, every finite vertex subset `F`,
+and every monomial order `m`, `D_F` has leading monomial `x_F`, leading coefficient `1`, and every
 monomial in its support divides `x_F`. -/
 theorem principalMinor_leadingTerm_universal
     {V : Type} [DecidableEq V]

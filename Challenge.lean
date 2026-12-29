@@ -18,9 +18,9 @@ Statement-first pure-kernel Lean 4 (`v4.35.0` + Mathlib) specification for the p
 Conjecture 4.11 of Hugo Corrales and Carlos E. Valencia (*Critical ideals of trees*,
 `arXiv:1504.06239v2`, Definition 2.8, Section 3, Lemma 3.2, Theorem 3.7 [previewed as
 Theorem 3.6 in the introduction], and Conjecture 4.11) and the
-stronger theorem that the inclusion-minimal `2`-matching determinants form a reduced universal
-Gröbner basis of every `j`-critical ideal `I_j(T, X) ⊆ ℤ[X]` of a finite tree `T` for every
-monomial order.
+equivalent all-orders formulation that the inclusion-minimal `2`-matching determinants form a
+reduced universal Gröbner basis of every `j`-critical ideal `I_j(T, X) ⊆ ℤ[X]` of a finite tree `T`
+for every monomial order.
 
 All definitions are verbatim copies of `CorralesValenciaConj411/Defs.lean`. The eight compared
 theorems below intentionally hold Palomar Comparator `sorry` placeholders; `Solution.lean` and
@@ -103,7 +103,7 @@ def IsComponentMeeting {V : Type} (T : SimpleGraph V) (S R C : Finset V) : Prop 
   (∀ u ∈ C, ∀ v ∈ C, ∃ w : T.Walk u v, ∀ x ∈ w.support, x ∉ S) ∧
   (∀ u ∈ C, ∀ v : V, v ∉ S → T.Adj u v → v ∈ C)
 
-/-- `K` is the exact set of all connected components of `T - S` that meet `R`. -/
+/-- `K` holds exactly the finite components of `T - S` meeting `R`: all of them if `V` is finite. -/
 def IsComponentsMeetingSet {V : Type} (T : SimpleGraph V) (S R : Finset V)
     (K : Finset (Finset V)) : Prop :=
   ∀ C : Finset V, C ∈ K ↔ IsComponentMeeting T S R C
@@ -152,8 +152,8 @@ theorem principalMinor_mem_criticalIdeal
     principalMinor T F ∈ criticalIdeal T j := by
   sorry
 
-/-- C3 (Universal monic leading term): For every graph `T`, every vertex subset `F`, and every
-monomial order `m`, `D_F` has leading monomial `x_F`, leading coefficient `1`, and every
+/-- C3 (Universal monic leading term): For every simple graph `T`, every finite vertex subset `F`,
+and every monomial order `m`, `D_F` has leading monomial `x_F`, leading coefficient `1`, and every
 monomial in its support divides `x_F`. -/
 theorem principalMinor_leadingTerm_universal
     {V : Type} [DecidableEq V]

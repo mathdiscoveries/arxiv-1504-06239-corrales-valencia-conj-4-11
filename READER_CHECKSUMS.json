@@ -1,23 +1,15 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
-      "path": "CITATION.cff",
-      "source_sha256": "b97eb2972f12473bec95970b3c78a1216f25c40d342c013952fcd137a14f7a8a",
-      "source_lines": 10,
-      "reader_sha256": "c8b2857da72bf74fa9b5a95bd37b5ab7c379e658ac0fed8c52a96ff4fd6b557b",
-      "reader_lines": 11,
-      "summary": "standalone reader metadata export"
-    },
-    {
       "path": "Challenge.lean",
-      "source_sha256": "04b80b62ddac0c1489aff102f51872b83eab27e588e5f4fe023e3cba1b5c789c",
+      "source_sha256": "c5651bbc0996e37144b5fb3ba962f25eb9d64037b35defe296ca0c8c790c5af2",
       "source_lines": 225,
-      "reader_sha256": "04b80b62ddac0c1489aff102f51872b83eab27e588e5f4fe023e3cba1b5c789c",
+      "reader_sha256": "c5651bbc0996e37144b5fb3ba962f25eb9d64037b35defe296ca0c8c790c5af2",
       "reader_lines": 225,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "b849f4fd76ec70f9ee034934507f1118caa2a9d2a32dc3780758d3bc925a8e4e",
+      "dossier_sha256": "04b80b62ddac0c1489aff102f51872b83eab27e588e5f4fe023e3cba1b5c789c",
       "dossier_code_sha256": "47365d74535ad01bb07ed0f9fa988d472ab6e2245b9f54916b35b4cfcb5cadc8",
       "dossier_doc_slots": [
         [
@@ -145,6 +137,107 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "04b80b62ddac0c1489aff102f51872b83eab27e588e5f4fe023e3cba1b5c789c",
+        "b849f4fd76ec70f9ee034934507f1118caa2a9d2a32dc3780758d3bc925a8e4e"
+      ]
+    },
+    {
+      "path": "CorralesValenciaConj411/Defs.lean",
+      "source_sha256": "4dde7cbad7620722f27cb27db9f7248cfb17bcfb4716fec35c2926b997dfb407",
+      "source_lines": 126,
+      "reader_sha256": "4dde7cbad7620722f27cb27db9f7248cfb17bcfb4716fec35c2926b997dfb407",
+      "reader_lines": 126,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "a1cc1b9cc673ee5eded7654178c6cbb115cea24c43092355023fe1a0f78254db",
+      "dossier_code_sha256": "8168cc0ff67965e76bcee91b9fe9cc84f04d73be090456b6653d299fd3484708",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ]
       ]
     },
     {
@@ -175,34 +268,197 @@
       ]
     },
     {
+      "path": "CorralesValenciaConj411/Minors.lean",
+      "source_sha256": "13b2ba1bf94a7acfd0cccdc54e5ca8918beb056a6f519efdc6a50937796b2454",
+      "source_lines": 1038,
+      "reader_sha256": "13b2ba1bf94a7acfd0cccdc54e5ca8918beb056a6f519efdc6a50937796b2454",
+      "reader_lines": 1038,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "35aeea941d14b19a9076ae0ec12450a5c6af646ddef827c9cfc81c0d103c9d02",
+      "dossier_code_sha256": "c26233a7b5a4926e73cbc0d3f829583cd08d45b46530ed6e867a390edc00906b",
+      "dossier_doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          219,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ],
+        [
+          350,
+          false,
+          "decl_doc"
+        ],
+        [
+          517,
+          false,
+          "decl_doc"
+        ],
+        [
+          961,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CorralesValenciaConj411/PathCover.lean",
+      "source_sha256": "33a81f06984172caa28408a6c4ee1bc179d7d89cd85a56b8840a4ed8d085eb16",
+      "source_lines": 1793,
+      "reader_sha256": "33a81f06984172caa28408a6c4ee1bc179d7d89cd85a56b8840a4ed8d085eb16",
+      "reader_lines": 1793,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "6f11217472328a4a426040a71feaef7ed94fe4d179fce832968861da840a70af",
+      "dossier_code_sha256": "f0bdda4edf1e4e95c44aad1affa23c3860094ee847d5aa9362bfc1399a6a02a0",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          402,
+          false,
+          "decl_doc"
+        ],
+        [
+          553,
+          false,
+          "decl_doc"
+        ],
+        [
+          809,
+          false,
+          "decl_doc"
+        ],
+        [
+          818,
+          false,
+          "decl_doc"
+        ],
+        [
+          1668,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CorralesValenciaConj411/Specialization.lean",
+      "source_sha256": "a030214f1b51688f2774539f7bc501c848ed9cb88c947ee8cc48e09aab141e50",
+      "source_lines": 1046,
+      "reader_sha256": "a030214f1b51688f2774539f7bc501c848ed9cb88c947ee8cc48e09aab141e50",
+      "reader_lines": 1046,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "aa022ef1a5f3004e91f2d60280493bfbb7f5ed6052dc86af6adc5749c3136a0a",
+      "dossier_code_sha256": "4d27190314fc5569060a581f8ea81a270b9135da7220ba496d7204b3857fe55b",
+      "dossier_doc_slots": [
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          151,
+          false,
+          "decl_doc"
+        ],
+        [
+          361,
+          false,
+          "decl_doc"
+        ],
+        [
+          912,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CorralesValenciaConj411/Verify.lean",
+      "source_sha256": "ba6f90f62cb67b1b6cba3f274878da7aaf7f3f916a4a4add2179381492561e14",
+      "source_lines": 25,
+      "reader_sha256": "ba6f90f62cb67b1b6cba3f274878da7aaf7f3f916a4a4add2179381492561e14",
+      "reader_lines": 25,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "82afe0aaaadbc696f83d86c73dd4d4f7054ad266d6dd4637ad4f785221ee3a3c",
+      "dossier_code_sha256": "1465b70d584331076fa19571b57d1e1241a87812b681f255526d437a327b62f2",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
       "path": "CorralesValenciaConj411/fidelity.json",
-      "source_sha256": "513bc9bfc0896c74623c97fa6be7d4ad9119a8e43a69648630e22e7f3576ccec",
-      "source_lines": 315,
-      "reader_sha256": "4b8e066f1750f0c01780735a5fc4636600e396860a29763cbdb96df155a60b72",
-      "reader_lines": 256,
-      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+      "source_sha256": "ba638f577cbaeb3f111221857b7b69af6fa9db7fd9f306b3925887e3d302d14f",
+      "source_lines": 141,
+      "reader_sha256": "f9a97fa57526612323ea6699bc8a74225ae71c1e4640ed14ea30a00b52da0c17",
+      "reader_lines": 123,
+      "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "CorralesValenciaConj411/receipt.json",
-      "source_sha256": "c3ec1599ca169cd0ae8c7186de87b0a79487afefb90cd45a8b14c159e264d849",
-      "source_lines": 1431,
-      "reader_sha256": "fca2959d7850dc088de5abbfd24bfc7d6696ba1834fe5f366247f08d5f781552",
-      "reader_lines": 1250,
+      "source_sha256": "e1ab1320d83684c7c599de236260ad94d4a414f8c562c6753532026da4c6077e",
+      "source_lines": 1461,
+      "reader_sha256": "e9d7c26e06844179a10f6a314a5cd4ac0daff92eac374bf85cd5b2139fd5daca",
+      "reader_lines": 1251,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "ec596b6c9798f6569a8b061162e6d990d421086138af80cd4e7f4d9859f89b55",
+      "source_sha256": "07bb2119fe85baed0bb6d6ed70a522e0d3317ed6d9d436417cb86d31c69dd287",
       "source_lines": 58,
-      "reader_sha256": "cdaa7dfd5a3f61e0eaeaf5c9bf56b4fdb6960a92ef42e77bab1a173a9b4d6d5f",
+      "reader_sha256": "10aef98423636c3b9fc1d7084de26281ac0c21b864b56d14b4bcfe5250039d91",
       "reader_lines": 60,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "445ac0759cd78212f90ffe2e6602aa8e5eb8c5953f300dbf40bccd8e56150dea",
+      "source_sha256": "a47398ac3e9d504fc39d9b219b44d2445e91394088af33a0339403276ed70900",
       "source_lines": 184,
-      "reader_sha256": "92c9bfa7702c73cc51671b8741f80663a35cdc86153557c4ec99056fc6095762",
+      "reader_sha256": "1cd33d716b1b8e549f9e733a64614a5076441ac27ab1813d2ec982a02cd8190d",
       "reader_lines": 183,
       "summary": "standalone reader metadata export"
     }

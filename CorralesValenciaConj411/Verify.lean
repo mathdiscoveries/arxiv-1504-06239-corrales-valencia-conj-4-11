@@ -10,9 +10,9 @@ public import CorralesValenciaConj411
 /-!
 # Axiom Verification (`CorralesValenciaConj411.Verify`)
 
-Audits every public proved theorem in `CorralesValenciaConj411` (all 8 compared declarations
-matching `Challenge.lean`) via `#print axioms`, verifying only the standard axioms
-`{propext, Classical.choice, Quot.sound}` with zero `sorry` and zero `native_decide`.
+Audits all eight explicitly stated comparison theorems in `CorralesValenciaConj411` (all 8
+compared declarations matching `Challenge.lean`) via `#print axioms`, verifying only the standard
+axioms `{propext, Classical.choice, Quot.sound}` with zero `sorry` and zero `native_decide`.
 -/
 
 #print axioms CorralesValenciaConj411.twoMatching_minor_eq_pm_principalMinor

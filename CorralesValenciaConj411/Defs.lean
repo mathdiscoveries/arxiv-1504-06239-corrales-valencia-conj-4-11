@@ -94,7 +94,7 @@ def IsComponentMeeting {V : Type} (T : SimpleGraph V) (S R C : Finset V) : Prop 
   (∀ u ∈ C, ∀ v ∈ C, ∃ w : T.Walk u v, ∀ x ∈ w.support, x ∉ S) ∧
   (∀ u ∈ C, ∀ v : V, v ∉ S → T.Adj u v → v ∈ C)
 
-/-- `K` is the exact set of all connected components of `T - S` that meet `R`. -/
+/-- `K` holds exactly the finite components of `T - S` meeting `R`: all of them if `V` is finite. -/
 def IsComponentsMeetingSet {V : Type} (T : SimpleGraph V) (S R : Finset V)
     (K : Finset (Finset V)) : Prop :=
   ∀ C : Finset V, C ∈ K ↔ IsComponentMeeting T S R C

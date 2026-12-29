@@ -15,8 +15,8 @@ import Mathlib.Tactic.Push
 # Path Covers and Tree Min-Max Theorem (`CorralesValenciaConj411.PathCover`)
 
 Proves compared theorems C4 and C5 of `CorralesValenciaConj411`:
-* `feasibleLoopSet_iff_pathCover`: a subset `B ⊆ V` of a finite tree `T` contains a feasible
-  loop set of size `j` if and only if `V \ B` can be covered by `r` vertex-disjoint simple
+* `feasibleLoopSet_iff_pathCover`: for a finite tree `T`, `j ≤ |V|` and `B ⊆ V`, `B` contains a
+  feasible loop set of size `j` if and only if `V \ B` can be covered by `r` vertex-disjoint simple
   paths in `T` with `r + j ≤ |V|`.
 * `pathCover_minmax`: for every finite tree `T` and every `R ⊆ V`, every path cover `P` of `R`
   and separator `S ⊆ V` satisfy `c_R(T - S) ≤ |P| + |S|`, and equality `c_R(T - S) = |P| + |S|`
@@ -1195,7 +1195,8 @@ private lemma subtree_minmax_attain
         rcases hz with hz1 | hz2
         · exact hwx z (by simpa [SimpleGraph.Walk.support_reverse] using hz1)
         · exact hwy z (List.mem_of_mem_tail hz2)
-      -- Split into Case 1 (no vertex has ≥ 2 active children) vs Case 2 (deepest branching vertex)
+      -- Split into Case 1 (no vertex has ≥ 2 active children) vs
+      -- Case 2 (branching vertex of minimum subtree size)
       let branchVerts : Finset { v : V // v ∈ U } :=
         Finset.univ.filter (fun u => 2 ≤ (activeChildren u).card)
       by_cases hbranch : branchVerts.Nonempty

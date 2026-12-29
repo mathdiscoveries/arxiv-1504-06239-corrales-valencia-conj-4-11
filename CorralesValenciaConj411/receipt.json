@@ -25,25 +25,25 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "CorralesValenciaConj411/Sanity.lean",
   "source_files": 8,
-  "sources_sha256": "750276008dd13fda176b880f718f794b71a7b9993ff1e498ffc348455b81cc3c",
+  "sources_sha256": "8315f795eff2db28c80f0656556a4ba7194ff65de25e8f676be6c00ca7a6e584",
   "per_file_sha256": {
     "CorralesValenciaConj411.lean": "442ebd9181573c6e25c8aff8e3fd2e5137f7973543c6856657478fe6a700c281",
-    "CorralesValenciaConj411/Defs.lean": "a1cc1b9cc673ee5eded7654178c6cbb115cea24c43092355023fe1a0f78254db",
+    "CorralesValenciaConj411/Defs.lean": "4dde7cbad7620722f27cb27db9f7248cfb17bcfb4716fec35c2926b997dfb407",
     "CorralesValenciaConj411/GroebnerBasis.lean": "540525ea0001b93c7b71bee81590e62dba406964e5f1eedaa34167b796668c04",
-    "CorralesValenciaConj411/Minors.lean": "35aeea941d14b19a9076ae0ec12450a5c6af646ddef827c9cfc81c0d103c9d02",
-    "CorralesValenciaConj411/PathCover.lean": "6f11217472328a4a426040a71feaef7ed94fe4d179fce832968861da840a70af",
+    "CorralesValenciaConj411/Minors.lean": "13b2ba1bf94a7acfd0cccdc54e5ca8918beb056a6f519efdc6a50937796b2454",
+    "CorralesValenciaConj411/PathCover.lean": "33a81f06984172caa28408a6c4ee1bc179d7d89cd85a56b8840a4ed8d085eb16",
     "CorralesValenciaConj411/Sanity.lean": "4b5dd0bd165cb50ca986e7e225b520028a4e44eb48d35af362e0364459b9a6e2",
-    "CorralesValenciaConj411/Specialization.lean": "aa022ef1a5f3004e91f2d60280493bfbb7f5ed6052dc86af6adc5749c3136a0a",
-    "CorralesValenciaConj411/Verify.lean": "82afe0aaaadbc696f83d86c73dd4d4f7054ad266d6dd4637ad4f785221ee3a3c"
+    "CorralesValenciaConj411/Specialization.lean": "a030214f1b51688f2774539f7bc501c848ed9cb88c947ee8cc48e09aab141e50",
+    "CorralesValenciaConj411/Verify.lean": "ba6f90f62cb67b1b6cba3f274878da7aaf7f3f916a4a4add2179381492561e14"
   },
   "inputs_sha256": {
-    "CorralesValenciaConj411/Verify.lean": "82afe0aaaadbc696f83d86c73dd4d4f7054ad266d6dd4637ad4f785221ee3a3c",
+    "CorralesValenciaConj411/Verify.lean": "ba6f90f62cb67b1b6cba3f274878da7aaf7f3f916a4a4add2179381492561e14",
     "CorralesValenciaConj411.lean": "442ebd9181573c6e25c8aff8e3fd2e5137f7973543c6856657478fe6a700c281",
-    "CorralesValenciaConj411/Defs.lean": "a1cc1b9cc673ee5eded7654178c6cbb115cea24c43092355023fe1a0f78254db",
+    "CorralesValenciaConj411/Defs.lean": "4dde7cbad7620722f27cb27db9f7248cfb17bcfb4716fec35c2926b997dfb407",
     "CorralesValenciaConj411/GroebnerBasis.lean": "540525ea0001b93c7b71bee81590e62dba406964e5f1eedaa34167b796668c04",
-    "CorralesValenciaConj411/Minors.lean": "35aeea941d14b19a9076ae0ec12450a5c6af646ddef827c9cfc81c0d103c9d02",
-    "CorralesValenciaConj411/PathCover.lean": "6f11217472328a4a426040a71feaef7ed94fe4d179fce832968861da840a70af",
-    "CorralesValenciaConj411/Specialization.lean": "aa022ef1a5f3004e91f2d60280493bfbb7f5ed6052dc86af6adc5749c3136a0a",
+    "CorralesValenciaConj411/Minors.lean": "13b2ba1bf94a7acfd0cccdc54e5ca8918beb056a6f519efdc6a50937796b2454",
+    "CorralesValenciaConj411/PathCover.lean": "33a81f06984172caa28408a6c4ee1bc179d7d89cd85a56b8840a4ed8d085eb16",
+    "CorralesValenciaConj411/Specialization.lean": "a030214f1b51688f2774539f7bc501c848ed9cb88c947ee8cc48e09aab141e50",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "206eb671cba7e8c4fbd52dd82a40c82cee518447fa2c6695c4c3cc4edb5751af"
   },
@@ -502,6 +502,7 @@
     "spec_comparator_checked": 24,
     "spec_comparator_theorems_checked": 8,
     "spec_comparator_definitions_checked": 16,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
