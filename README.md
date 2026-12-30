@@ -1,4 +1,4 @@
-# Proof of Corrales–Valencia Conjecture 4.11 (`CorralesValenciaConj411`)
+# Proof of Corrales-Valencia Conjecture 4.11 on Critical Ideals of Trees (arXiv:1504.06239)
 
 Standalone pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`, zero umbrella imports, zero `sorry` outside `Challenge.lean`, zero `native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only) formalization proving Conjecture 4.11 of H. Corrales and C. E. Valencia (*Critical ideals of trees*, `arXiv:1504.06239v2`, Definition 2.8, Theorem 3.7 [previewed as Theorem 3.6 in the introduction], and Conjecture 4.11) simultaneously for every monomial order: the minimal `2`-matching determinants form a **reduced universal Gröbner basis** of every `j`-critical ideal `I_j(T, X) ⊆ ℤ[X]` of a finite tree `T`. Because each determinant has the same leading monomial in every order, this form is equivalent to the degree lexicographic statement.
 

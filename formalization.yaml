@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Proof of Conjecture 4.11 on Reduced Universal Gröbner Bases of Critical Ideals of Trees"
+  name: "Proof of Corrales-Valencia Conjecture 4.11 on Critical Ideals of Trees (arXiv:1504.06239)"
   description: "Pure-kernel Lean 4.35 + Mathlib formalization proving Conjecture 4.11 of Hugo Corrales and Carlos E. Valencia (arXiv:1504.06239v2) for all critical ideals of finite trees over Z[X], simultaneously for every monomial order, with all 8 of 8 compared statements proved unconditionally (zero sorry in the proved solution and library, zero native_decide, standard axioms only). For a finite tree T on n >= 1 vertices with generalized Laplacian L(T, X) = diag(x_v) - A(T) and 1 <= j <= n, let I_j(T, X) be the ideal of j x j minors of L(T, X) in Z[X], and let B_j consist of the principal minors det L[F, F] over inclusion-minimal loop sets F of size-j 2-matchings of the looped tree T^l. Combining tree edge-cut flows, a rooted-tree path-covering min-max theorem, low-rank diagonal specializations as t -> infinity, and monic multivariate division over Z[X], we prove B_j is a reduced universal Gröbner basis of I_j(T, X) for every monomial order, including degree lexicographic order. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1504-06239-corrales-valencia-conj-4-11"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["05C05", "13P10", "05C50"]
 
 sources:
-  - title: "Proof of Conjecture 4.11 on Reduced Universal Gröbner Bases of Critical Ideals of Trees"
+  - title: "Proof of Corrales-Valencia Conjecture 4.11 on Critical Ideals of Trees (arXiv:1504.06239)"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25410481"

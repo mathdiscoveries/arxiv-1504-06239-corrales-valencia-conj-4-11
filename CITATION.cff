@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "Proof of Conjecture 4.11 on Reduced Universal Gröbner Bases of Critical Ideals of Trees"
+title: "Proof of Corrales-Valencia Conjecture 4.11 on Critical Ideals of Trees (arXiv:1504.06239)"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."
