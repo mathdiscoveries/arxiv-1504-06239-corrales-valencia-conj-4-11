@@ -50,7 +50,7 @@ sources:
     type: book
     location: "https://doi.org/10.1090/gsm/003"
     relationship: background
-    note: "Graduate Studies in Mathematics, Vol. 3, American Mathematical Society (1994), Zbl 0803.13015; standard textbook reference for Gröbner bases over principal ideal domains."
+    note: "Graduate Studies in Mathematics, Vol. 3, American Mathematical Society (1994), Zbl 0803.13015; standard textbook reference for Gröbner bases over principal ideal domains; metadata verified (book not read in full)."
   - title: "Critical ideals, minimum rank and zero forcing number"
     authors:
       - "Carlos A. Alfaro"
@@ -160,7 +160,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "An automated statement-fidelity assessment examines all 8 compared formal theorem statements (marked 6 main and 2 supporting in CorralesValenciaConj411/fidelity.json, before the editorial 5-main and 3-supporting grouping used in this package and the companion preprint), all 16 project-local specification definitions in Challenge.lean, and the Sanity.lean tests (8 hypothesis-satisfiability witnesses plus 32 affirmative and negative tests covering every definition), mapping and comparing the formal statements against the companion informal mathematical statements in CorralesValenciaConj411/fidelity.json. Mechanically, the Lean 4.35.0 kernel (lake build and CorralesValenciaConj411/Verify.lean covering all 8 compared theorems) verifies zero sorry in Solution.lean and the proved library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+  notes: "An automated statement-fidelity assessment examines all 8 compared formal theorem statements (C1–C3 marked supporting and C4–C8 marked main in CorralesValenciaConj411/fidelity.json, the same grouping of 5 main and 3 supporting statements as in this package and the companion preprint), all 16 project-local specification definitions in Challenge.lean, and the Sanity.lean tests (8 hypothesis-satisfiability witnesses plus 32 affirmative and negative tests covering every definition), mapping and comparing the formal statements against the companion informal mathematical statements in CorralesValenciaConj411/fidelity.json. Mechanically, the Lean 4.35.0 kernel (lake build and CorralesValenciaConj411/Verify.lean covering all 8 compared theorems) verifies zero sorry in Solution.lean and the proved library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "CorralesValenciaConj411"
